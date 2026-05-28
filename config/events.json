@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "event_id": "E001",
+      "event_name": "Hackathon"
+    },
+    {
+      "event_id": "E002",
+      "event_name": "Paper Presentation"
+    },
+    {
+      "event_id": "E003",
+      "event_name": "Code Sprint"
+    },
+    {
+      "event_id": "E004",
+      "event_name": "Workshop"
+    },
+    {
+      "event_id": "E005",
+      "event_name": "Tech Talk"
+    }
+  ]
+}
