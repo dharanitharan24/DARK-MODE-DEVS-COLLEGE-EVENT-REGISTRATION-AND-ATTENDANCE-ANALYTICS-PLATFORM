@@ -1,0 +1,1051 @@
+registration_id,email_id,department,year,event_name,registration_date
+REG0001,tamara.baird@college.edu,ECE,2.0,Code Sprint,2026-05-21
+REG0002,david.rodgers@yahoo.com,EEE,1.0,Paper Presentation,2026-05-16
+REG0003,michelle.riddle@gmail.com,IT,4.0,Workshop,2026-05-05
+REG0004,kelsey.morse@yahoo.com,EEE,3.0,Hackathon,2026-05-13
+REG0005,david.martin@yahoo.com,MECH,2.0,Code Sprint,2026-05-09
+REG0006,spencer.davis@college.edu,ECE,3.0,Paper Presentation,2026-05-17
+REG0007,cameron.gomez@yahoo.com,EEE,3.0,Paper Presentation,2026-05-21
+REG0008,mason.weaver@college.edu,MECH,2.0,Tech Talk,2026-05-19
+REG0009,frances.walker@yahoo.com,CSE,3.0,Paper Presentation,2026-05-20
+REG0010,savannah.cochran@gmail.com,EEE,2.0,Workshop,2026-05-07
+REG0011,elizabeth.reilly@gmail.com,EEE,4.0,Paper Presentation,2026-05-15
+REG0012,edward.richardson@yahoo.com,EEE,2.0,Workshop,2026-05-19
+REG0013,daniel.porter@yahoo.com,ECE,1.0,Hackathon,2026-05-08
+REG0014,sean.humphrey@gmail.com,MECH,4.0,Workshop,2026-05-06
+REG0015,gary.harris@college.edu,MECH,3.0,Workshop,2026-05-11
+REG0016,heather.carr@yahoo.com,ECE,4.0,Workshop,2026-05-15
+REG0017,diane.martin@yahoo.com,CSE,2.0,Code Sprint,2026-05-16
+REG0018,rachel.burke@yahoo.com,CSE,2.0,Hackathon,2026-05-07
+REG0019,rebecca.gardner@college.edu,EEE,2.0,Workshop,2026-05-17
+REG0020,matthew.allen@gmail.com,ECE,2.0,Code Sprint,2026-05-15
+REG0021,daniel.wilson@yahoo.com,EEE,4.0,Code Sprint,2026-05-02
+REG0022,brian.thomas@yahoo.com,EEE,4.0,Code Sprint,2026-05-12
+REG0023,robert.jenkins@college.edu,MECH,1.0,Hackathon,2026-05-08
+REG0024,jacqueline.riddle@gmail.com,CSE,2.0,Workshop,2026-05-17
+REG0025,william.gregory@college.edu,MECH,4.0,Tech Talk,2026-05-14
+REG0026,carl.williams@college.edu,IT,2.0,Tech Talk,2026-05-02
+REG0027,maria.yates@college.edu,MECH,2.0,Code Sprint,2026-05-19
+REG0028,eric.pope@gmail.com,IT,4.0,Workshop,2026-05-21
+REG0029,brianna.oconnor@college.edu,IT,4.0,Code Sprint,2026-05-06
+REG0030,evelyn.lyons@gmail.com,CSE,2.0,Hackathon,2026-05-04
+REG0031,adrian.baldwin@college.edu,EEE,3.0,Code Sprint,2026-05-20
+REG0032,kimberly.dunn@gmail.com,ECE,2.0,Tech Talk,2026-05-16
+REG0033,samantha.downs@college.edu,CSE,1.0,Tech Talk,2026-05-16
+REG0034,april.durham@gmail.com,EEE,1.0,Hackathon,2026-05-08
+REG0035,debbie.hammond@college.edu,MECH,2.0,Workshop,2026-05-05
+REG0036,steven.wells@gmail.com,ECE,2.0,Paper Presentation,2026-05-20
+REG0037,grace.lee@yahoo.com,EEE,1.0,Workshop,2026-05-08
+REG0038,amy.brown@gmail.com,MECH,2.0,Workshop,2026-05-13
+REG0039,laura.richardson@college.edu,CSE,3.0,Workshop,2026-05-09
+REG0040,arthur.watson@gmail.com,IT,2.0,Paper Presentation,2026-05-08
+REG0041,priscilla.greene@yahoo.com,ECE,3.0,Code Sprint,2026-05-13
+REG0042,alyssa.huerta@gmail.com,CSE,4.0,Hackathon,2026-05-16
+REG0043,cynthia.hester@yahoo.com,IT,1.0,Paper Presentation,2026-05-02
+REG0044,anna.ward@gmail.com,IT,4.0,Hackathon,2026-05-07
+REG0045,jeffrey.bryant@gmail.com,MECH,3.0,Workshop,2026-05-13
+REG0046,david.peterson@college.edu,IT,1.0,Hackathon,2026-05-09
+REG0047,daniel.reed@gmail.com,ECE,2.0,Code Sprint,2026-05-13
+REG0048,erik.edwards@yahoo.com,CSE,4.0,Paper Presentation,2026-05-09
+REG0049,guy.ryan@college.edu,IT,2.0,Tech Talk,2026-05-19
+REG0050,steven.zavala@yahoo.com,IT,1.0,Workshop,2026-05-10
+REG0051,michael.rodriguez@yahoo.com,MECH,2.0,Hackathon,2026-05-05
+REG0052,kylie.hall@college.edu,ECE,4.0,Workshop,2026-05-20
+REG0053,heather.perry@gmail.com,IT,4.0,Paper Presentation,2026-05-06
+REG0054,victoria.anderson@gmail.com,MECH,3.0,Code Sprint,2026-05-05
+REG0055,michael.wright@gmail.com,IT,4.0,Code Sprint,2026-05-15
+REG0056,andrew.williams@college.edu,EEE,3.0,Tech Talk,2026-05-04
+REG0057,david.johnson@gmail.com,EEE,4.0,Workshop,2026-05-11
+REG0058,bryan.cooper@gmail.com,CSE,2.0,Code Sprint,2026-05-09
+REG0059,katherine.roy@gmail.com,ECE,3.0,Workshop,2026-05-12
+REG0060,trevor.williams@college.edu,IT,3.0,Paper Presentation,2026-05-05
+REG0061,dawn.parrish@gmail.com,IT,2.0,Tech Talk,2026-05-08
+REG0062,joseph.herrera@gmail.com,IT,1.0,Paper Presentation,2026-05-14
+REG0063,stacey.rodriguez@college.edu,IT,1.0,Hackathon,2026-05-02
+REG0064,lisa.schultz@college.edu,MECH,2.0,Tech Talk,2026-05-02
+REG0065,lori.vasquez@college.edu,CSE,4.0,Hackathon,2026-05-07
+REG0066,thomas.alvarez@college.edu,EEE,3.0,Hackathon,2026-05-13
+REG0067,alexis.chen@yahoo.com,EEE,2.0,Paper Presentation,2026-05-07
+REG0068,jeffrey.le@college.edu,EEE,2.0,Paper Presentation,2026-05-19
+REG0069,elizabeth.wise@college.edu,ECE,1.0,Code Sprint,2026-05-10
+REG0070,julie.lucas@gmail.com,ECE,1.0,Hackathon,2026-05-16
+REG0071,robert.nelson@college.edu,IT,1.0,Tech Talk,2026-05-08
+REG0072,robert.chaney@gmail.com,ECE,2.0,Paper Presentation,2026-05-03
+REG0073,patricia.joseph@gmail.com,MECH,3.0,Paper Presentation,2026-05-03
+REG0074,wendy.mann@gmail.com,MECH,3.0,Code Sprint,2026-05-19
+REG0075,phillip.thomas@college.edu,MECH,2.0,Tech Talk,2026-05-08
+REG0076,angela.cole@gmail.com,CSE,1.0,Tech Talk,2026-05-06
+REG0077,diana.aguilar@gmail.com,ECE,3.0,Workshop,2026-05-13
+REG0078,leah.peterson@gmail.com,EEE,1.0,Tech Talk,2026-05-06
+REG0079,joel.leon@yahoo.com,EEE,1.0,Code Sprint,2026-05-02
+REG0080,michelle.hopkins@college.edu,CSE,1.0,Workshop,2026-05-07
+REG0081,stephanie.smith@yahoo.com,CSE,1.0,Tech Talk,2026-05-20
+REG0082,michael.porter@gmail.com,EEE,1.0,Tech Talk,2026-05-18
+REG0083,cheryl.craig@college.edu,MECH,3.0,Hackathon,2026-05-08
+REG0084,meredith.smith@gmail.com,CSE,3.0,Hackathon,2026-05-16
+REG0085,raymond.jones@yahoo.com,MECH,1.0,Workshop,2026-05-15
+REG0086,claudia.castro@yahoo.com,CSE,3.0,Hackathon,2026-05-01
+REG0087,christopher.salazar@yahoo.com,ECE,2.0,Workshop,2026-05-07
+REG0088,dawn.olson@yahoo.com,CSE,2.0,Hackathon,2026-05-10
+REG0089,kathleen.sandoval@college.edu,CSE,4.0,Tech Talk,2026-05-19
+REG0090,gloria.phillips@gmail.com,CSE,2.0,Code Sprint,2026-05-02
+REG0091,nicholas.kelley@gmail.com,MECH,2.0,Paper Presentation,2026-05-20
+REG0092,rachel.allen@college.edu,CSE,4.0,Paper Presentation,2026-05-15
+REG0093,jonathan.massey@yahoo.com,CSE,4.0,Code Sprint,2026-05-03
+REG0094,david.gill@yahoo.com,IT,3.0,Code Sprint,2026-05-08
+REG0095,catherine.marquez@gmail.com,MECH,3.0,Workshop,2026-05-19
+REG0096,jimmy.reed@gmail.com,MECH,2.0,Workshop,2026-05-04
+REG0097,julie.edwards@gmail.com,IT,1.0,Code Sprint,2026-05-16
+REG0098,cassandra.hardy@yahoo.com,EEE,3.0,Workshop,2026-05-09
+REG0099,david.george@gmail.com,CSE,1.0,Workshop,2026-05-15
+REG0100,laura.washington@yahoo.com,CSE,3.0,Tech Talk,2026-05-05
+REG0101,joel.johnson@gmail.com,MECH,2.0,Code Sprint,2026-05-03
+REG0102,dustin.ellis@yahoo.com,CSE,3.0,Workshop,2026-05-13
+REG0103,kenneth.king@gmail.com,ECE,3.0,Paper Presentation,2026-05-09
+REG0104,joseph.wilson@gmail.com,ECE,2.0,Paper Presentation,2026-05-04
+REG0105,amanda.chavez@yahoo.com,MECH,2.0,Hackathon,2026-05-09
+REG0106,david.ward@college.edu,MECH,3.0,Hackathon,2026-05-18
+REG0107,jennifer.jenkins@college.edu,CSE,1.0,Workshop,2026-05-12
+REG0108,jose.taylor@college.edu,CSE,3.0,Tech Talk,2026-05-02
+REG0109,karen.ross@yahoo.com,MECH,3.0,Workshop,2026-05-18
+REG0110,anthony.anthony@gmail.com,MECH,4.0,Code Sprint,2026-05-05
+REG0111,thomas.chan@yahoo.com,EEE,3.0,Tech Talk,2026-05-14
+REG0112,john.phelps@yahoo.com,ECE,4.0,Workshop,2026-05-11
+REG0113,stephanie.yu@yahoo.com,EEE,1.0,Code Sprint,2026-05-18
+REG0114,jodi.lopez@yahoo.com,ECE,1.0,Tech Talk,2026-05-08
+REG0115,tammy.davis@college.edu,ECE,4.0,Tech Talk,2026-05-10
+REG0116,kaitlyn.gallegos@yahoo.com,MECH,4.0,Hackathon,2026-05-14
+REG0117,tammy.hill@yahoo.com,IT,2.0,Workshop,2026-05-19
+REG0118,christopher.rojas@yahoo.com,ECE,3.0,Hackathon,2026-05-03
+REG0119,jeremiah.thornton@yahoo.com,IT,3.0,Paper Presentation,2026-05-03
+REG0120,kevin.walker@gmail.com,IT,2.0,Tech Talk,2026-05-08
+REG0121,brandon.ortega@gmail.com,CSE,4.0,Hackathon,2026-05-03
+REG0122,cindy.rodriguez@gmail.com,MECH,3.0,Tech Talk,2026-05-16
+REG0123,justin.robertson@yahoo.com,IT,3.0,Hackathon,2026-05-09
+REG0124,kyle.ortiz@gmail.com,MECH,1.0,Workshop,2026-05-21
+REG0125,ashley.wright@gmail.com,CSE,4.0,Paper Presentation,2026-05-15
+REG0126,amy.lopez@gmail.com,ECE,2.0,Paper Presentation,2026-05-03
+REG0127,tamara.mccarthy@gmail.com,EEE,4.0,Workshop,2026-05-07
+REG0128,michael.gilmore@college.edu,IT,1.0,Paper Presentation,2026-05-12
+REG0129,ryan.beard@gmail.com,ECE,1.0,Workshop,2026-05-15
+REG0130,chase.brown@gmail.com,CSE,2.0,Hackathon,2026-05-15
+REG0131,marco.brady@college.edu,ECE,2.0,Code Sprint,2026-05-05
+REG0132,richard.smith@gmail.com,ECE,4.0,Paper Presentation,2026-05-06
+REG0133,jason.bryant@college.edu,MECH,3.0,Tech Talk,2026-05-15
+REG0134,kimberly.robertson@yahoo.com,MECH,3.0,Hackathon,2026-05-15
+REG0135,theresa.guzman@yahoo.com,IT,4.0,Workshop,2026-05-12
+REG0136,timothy.howe@gmail.com,EEE,2.0,Paper Presentation,2026-05-11
+REG0137,michael.price@gmail.com,IT,1.0,Tech Talk,2026-05-12
+REG0138,evan.harris@yahoo.com,IT,1.0,Paper Presentation,2026-05-20
+REG0139,tammy.flores@college.edu,MECH,4.0,Workshop,2026-05-07
+REG0140,george.brown@gmail.com,CSE,4.0,Tech Talk,2026-05-17
+REG0141,charles.howard@yahoo.com,IT,4.0,Hackathon,2026-05-06
+REG0142,michael.richardson@college.edu,IT,3.0,Paper Presentation,2026-05-12
+REG0143,brittany.johnson@gmail.com,IT,3.0,Hackathon,2026-05-10
+REG0144,thomas.rivera@gmail.com,CSE,4.0,Paper Presentation,2026-05-03
+REG0145,kevin.wade@gmail.com,CSE,1.0,Tech Talk,2026-05-14
+REG0146,kimberly.williams@college.edu,CSE,2.0,Hackathon,2026-05-05
+REG0147,paul.murphy@college.edu,CSE,2.0,Workshop,2026-05-16
+REG0148,michael.ramirez@college.edu,EEE,2.0,Workshop,2026-05-16
+REG0149,daniel.huff@yahoo.com,MECH,1.0,Paper Presentation,2026-05-10
+REG0150,lori.miller@college.edu,CSE,2.0,Workshop,2026-05-03
+REG0151,kevin.hays@college.edu,MECH,3.0,Code Sprint,2026-05-20
+REG0152,billy.robertson@gmail.com,CSE,3.0,Hackathon,2026-05-01
+REG0153,christina.berry@college.edu,ECE,3.0,Tech Talk,2026-05-08
+REG0154,stephanie.higgins@college.edu,EEE,1.0,Hackathon,2026-05-14
+REG0155,pamela.miller@gmail.com,IT,3.0,Code Sprint,2026-05-06
+REG0156,michael.dennis@yahoo.com,MECH,1.0,Tech Talk,2026-05-05
+REG0157,scott.brown@college.edu,MECH,1.0,Paper Presentation,2026-05-04
+REG0158,vincent.mack@yahoo.com,IT,2.0,Workshop,2026-05-19
+REG0159,samantha.jones@gmail.com,IT,1.0,Code Sprint,2026-05-06
+REG0160,max.mccarthy@college.edu,CSE,3.0,Paper Presentation,2026-05-13
+REG0161,adrian.brown@college.edu,ECE,1.0,Code Sprint,2026-05-07
+REG0162,brittney.burgess@yahoo.com,ECE,3.0,Tech Talk,2026-05-21
+REG0163,james.williams@yahoo.com,CSE,3.0,Hackathon,2026-05-12
+REG0164,amanda.smith@college.edu,MECH,2.0,Hackathon,2026-05-12
+REG0165,eric.ramos@college.edu,ECE,1.0,Paper Presentation,2026-05-19
+REG0166,cody.lawrence@gmail.com,MECH,1.0,Paper Presentation,2026-05-10
+REG0167,james.mills@college.edu,MECH,3.0,Tech Talk,2026-05-18
+REG0168,cheryl.gordon@college.edu,IT,3.0,Tech Talk,2026-05-09
+REG0169,deborah.wilcox@college.edu,MECH,4.0,Paper Presentation,2026-05-10
+REG0170,jeffrey.snyder@gmail.com,CSE,3.0,Code Sprint,2026-05-09
+REG0171,lawrence.garza@yahoo.com,CSE,1.0,Code Sprint,2026-05-08
+REG0172,james.hurley@college.edu,EEE,1.0,Workshop,2026-05-19
+REG0173,jennifer.carpenter@college.edu,ECE,3.0,Workshop,2026-05-14
+REG0174,lindsay.mercado@yahoo.com,EEE,2.0,Workshop,2026-05-20
+REG0175,faith.manning@college.edu,ECE,4.0,Hackathon,2026-05-21
+REG0176,shannon.jones@college.edu,ECE,2.0,Workshop,2026-05-02
+REG0177,sarah.gonzalez@college.edu,IT,3.0,Paper Presentation,2026-05-10
+REG0178,gary.king@college.edu,MECH,3.0,Code Sprint,2026-05-12
+REG0179,kimberly.moreno@gmail.com,MECH,1.0,Code Sprint,2026-05-14
+REG0180,rhonda.hall@yahoo.com,CSE,4.0,Code Sprint,2026-05-05
+REG0181,stephen.jackson@college.edu,ECE,2.0,Paper Presentation,2026-05-16
+REG0182,andrew.morrison@yahoo.com,CSE,1.0,Paper Presentation,2026-05-09
+REG0183,madison.davis@yahoo.com,CSE,4.0,Code Sprint,2026-05-17
+REG0184,stephanie.gomez@gmail.com,ECE,1.0,Code Sprint,2026-05-02
+REG0185,eric.evans@yahoo.com,EEE,4.0,Code Sprint,2026-05-05
+REG0186,charles.payne@yahoo.com,ECE,4.0,Workshop,2026-05-11
+REG0187,erik.evans@yahoo.com,EEE,2.0,Workshop,2026-05-01
+REG0188,dawn.king@gmail.com,CSE,3.0,Hackathon,2026-05-12
+REG0189,austin.adams@gmail.com,CSE,4.0,Tech Talk,2026-05-16
+REG0190,ashley.rhodes@college.edu,MECH,2.0,Paper Presentation,2026-05-18
+REG0191,daniel.adkins@yahoo.com,IT,2.0,Tech Talk,2026-05-03
+REG0192,debra.miller@college.edu,ECE,1.0,Paper Presentation,2026-05-08
+REG0193,ashley.townsend@yahoo.com,CSE,4.0,Hackathon,2026-05-01
+REG0194,anthony.church@gmail.com,CSE,2.0,Workshop,2026-05-04
+REG0195,lisa.willis@yahoo.com,ECE,4.0,Workshop,2026-05-10
+REG0196,madison.murray@yahoo.com,ECE,3.0,Paper Presentation,2026-05-08
+REG0197,kevin.gibson@yahoo.com,CSE,2.0,Tech Talk,2026-05-17
+REG0198,brenda.thompson@college.edu,IT,1.0,Paper Presentation,2026-05-03
+REG0199,susan.reed@gmail.com,ECE,3.0,Code Sprint,2026-05-02
+REG0200,jennifer.huffman@gmail.com,CSE,4.0,Code Sprint,2026-05-20
+REG0201,dennis.ortega@yahoo.com,IT,1.0,Tech Talk,2026-05-09
+REG0202,rachel.conrad@college.edu,EEE,1.0,Hackathon,2026-05-07
+REG0203,thomas.padilla@college.edu,IT,1.0,Paper Presentation,2026-05-05
+REG0204,christine.brown@gmail.com,IT,1.0,Code Sprint,2026-05-08
+REG0205,katherine.cline@yahoo.com,EEE,3.0,Tech Talk,2026-05-04
+REG0206,antonio.thomas@college.edu,CSE,1.0,Paper Presentation,2026-05-19
+REG0207,david.ramos@yahoo.com,EEE,4.0,Workshop,2026-05-20
+REG0208,heather.donaldson@yahoo.com,IT,3.0,Code Sprint,2026-05-03
+REG0209,angela.paul@yahoo.com,IT,1.0,Tech Talk,2026-05-19
+REG0210,shari.bullock@yahoo.com,CSE,4.0,Tech Talk,2026-05-02
+REG0211,sandra.villanueva@yahoo.com,CSE,3.0,Hackathon,2026-05-06
+REG0212,alexis.roman@yahoo.com,EEE,1.0,Workshop,2026-05-19
+REG0213,kevin.shepherd@college.edu,IT,1.0,Workshop,2026-05-04
+REG0214,scott.rivera@college.edu,IT,2.0,Paper Presentation,2026-05-19
+REG0215,arthur.jordan@college.edu,ECE,4.0,Tech Talk,2026-05-20
+REG0216,scott.robinson@gmail.com,CSE,3.0,Hackathon,2026-05-09
+REG0217,daniel.schneider@gmail.com,IT,4.0,Tech Talk,2026-05-18
+REG0218,tina.hill@yahoo.com,MECH,4.0,Tech Talk,2026-05-07
+REG0219,alexandra.lopez@college.edu,IT,1.0,Hackathon,2026-05-03
+REG0220,william.kelley@gmail.com,ECE,3.0,Hackathon,2026-05-19
+REG0221,melissa.stuart@yahoo.com,ECE,4.0,Paper Presentation,2026-05-17
+REG0222,susan.bates@gmail.com,IT,2.0,Workshop,2026-05-13
+REG0223,margaret.king@yahoo.com,ECE,4.0,Paper Presentation,2026-05-21
+REG0224,patrick.johnson@yahoo.com,CSE,1.0,Paper Presentation,2026-05-16
+REG0225,tracy.wilkinson@gmail.com,CSE,4.0,Code Sprint,2026-05-09
+REG0226,kim.griffin@yahoo.com,CSE,3.0,Tech Talk,2026-05-20
+REG0227,lauren.evans@college.edu,MECH,2.0,Workshop,2026-05-03
+REG0228,jonathan.contreras@gmail.com,CSE,2.0,Workshop,2026-05-18
+REG0229,adam.wilson@college.edu,MECH,1.0,Hackathon,2026-05-16
+REG0230,eric.moreno@gmail.com,ECE,3.0,Tech Talk,2026-05-19
+REG0231,laura.andrade@college.edu,IT,2.0,Code Sprint,2026-05-19
+REG0232,tina.johnson@college.edu,CSE,3.0,Hackathon,2026-05-17
+REG0233,ashley.johnson@gmail.com,EEE,3.0,Hackathon,2026-05-07
+REG0234,valerie.hampton@college.edu,IT,1.0,Code Sprint,2026-05-17
+REG0235,alexander.garcia@yahoo.com,EEE,2.0,Tech Talk,2026-05-10
+REG0236,alicia.gay@yahoo.com,CSE,1.0,Tech Talk,2026-05-10
+REG0237,vincent.ray@college.edu,ECE,4.0,Code Sprint,2026-05-09
+REG0238,rose.bennett@college.edu,ECE,2.0,Tech Talk,2026-05-14
+REG0239,lori.martinez@gmail.com,CSE,1.0,Hackathon,2026-05-17
+REG0240,tracy.wilcox@college.edu,CSE,2.0,Code Sprint,2026-05-06
+REG0241,ashley.cuevas@yahoo.com,EEE,1.0,Workshop,2026-05-15
+REG0242,peter.freeman@yahoo.com,IT,1.0,Paper Presentation,2026-05-10
+REG0243,tiffany.phillips@gmail.com,ECE,3.0,Hackathon,2026-05-09
+REG0244,joshua.thomas@yahoo.com,CSE,1.0,Hackathon,2026-05-18
+REG0245,mary.wiggins@yahoo.com,IT,2.0,Code Sprint,2026-05-07
+REG0246,lisa.williamson@yahoo.com,CSE,1.0,Code Sprint,2026-05-14
+REG0247,mary.cunningham@gmail.com,IT,1.0,Code Sprint,2026-05-21
+REG0248,elizabeth.goodman@college.edu,IT,4.0,Workshop,2026-05-05
+REG0249,ian.cook@yahoo.com,CSE,3.0,Code Sprint,2026-05-20
+REG0250,jennifer.colon@college.edu,CSE,4.0,Code Sprint,2026-05-04
+REG0251,dakota.ward@gmail.com,MECH,4.0,Paper Presentation,2026-05-05
+REG0252,christina.trevino@yahoo.com,IT,1.0,Workshop,2026-05-14
+REG0253,lori.brown@yahoo.com,CSE,4.0,Tech Talk,2026-05-04
+REG0254,matthew.harris@college.edu,MECH,1.0,Workshop,2026-05-08
+REG0255,terri.jensen@gmail.com,CSE,2.0,Tech Talk,2026-05-18
+REG0256,rickey.hernandez@college.edu,CSE,3.0,Tech Talk,2026-05-01
+REG0257,nancy.harris@yahoo.com,ECE,2.0,Tech Talk,2026-05-21
+REG0258,megan.garcia@yahoo.com,ECE,1.0,Workshop,2026-05-20
+REG0259,melissa.bradley@college.edu,CSE,4.0,Hackathon,2026-05-15
+REG0260,steven.huffman@yahoo.com,ECE,3.0,Tech Talk,2026-05-09
+REG0261,kerry.ward@gmail.com,IT,1.0,Code Sprint,2026-05-14
+REG0262,ashley.miranda@yahoo.com,CSE,3.0,Paper Presentation,2026-05-07
+REG0263,zachary.carlson@college.edu,IT,2.0,Code Sprint,2026-05-12
+REG0264,tina.barnett@yahoo.com,IT,1.0,Code Sprint,2026-05-19
+REG0265,wesley.flynn@college.edu,MECH,2.0,Code Sprint,2026-05-21
+REG0266,cynthia.wagner@gmail.com,IT,4.0,Paper Presentation,2026-05-04
+REG0267,stephanie.wright@college.edu,IT,4.0,Workshop,2026-05-15
+REG0268,richard.potts@college.edu,CSE,4.0,Paper Presentation,2026-05-11
+REG0269,carol.garner@yahoo.com,ECE,4.0,Code Sprint,2026-05-21
+REG0270,debbie.nichols@college.edu,CSE,4.0,Tech Talk,2026-05-13
+REG0271,chad.stanley@college.edu,CSE,2.0,Code Sprint,2026-05-18
+REG0272,andrea.kennedy@college.edu,ECE,3.0,Tech Talk,2026-05-18
+REG0273,kyle.lopez@college.edu,IT,1.0,Paper Presentation,2026-05-03
+REG0274,derek.eaton@gmail.com,CSE,3.0,Tech Talk,2026-05-02
+REG0275,caitlyn.walls@gmail.com,CSE,1.0,Hackathon,2026-05-10
+REG0276,timothy.blankenship@yahoo.com,IT,1.0,Tech Talk,2026-05-15
+REG0277,andrea.patterson@college.edu,ECE,1.0,Hackathon,2026-05-02
+REG0278,kathleen.morales@gmail.com,IT,4.0,Workshop,2026-05-08
+REG0279,colleen.phillips@yahoo.com,IT,1.0,Workshop,2026-05-07
+REG0280,eric.cannon@gmail.com,ECE,3.0,Hackathon,2026-05-11
+REG0281,rachel.jones@college.edu,EEE,1.0,Code Sprint,2026-05-20
+REG0282,danielle.wells@college.edu,IT,4.0,Tech Talk,2026-05-12
+REG0283,chad.gonzalez@college.edu,CSE,4.0,Paper Presentation,2026-05-18
+REG0284,billy.rodriguez@gmail.com,MECH,4.0,Code Sprint,2026-05-06
+REG0285,patricia.murphy@yahoo.com,EEE,3.0,Tech Talk,2026-05-14
+REG0286,timothy.roberts@gmail.com,EEE,3.0,Paper Presentation,2026-05-07
+REG0287,mary.gay@yahoo.com,EEE,4.0,Workshop,2026-05-01
+REG0288,christina.gibson@yahoo.com,EEE,1.0,Paper Presentation,2026-05-16
+REG0289,robert.cooper@gmail.com,IT,3.0,Paper Presentation,2026-05-17
+REG0290,christopher.hill@gmail.com,CSE,4.0,Code Sprint,2026-05-16
+REG0291,john.thompson@college.edu,IT,3.0,Code Sprint,2026-05-18
+REG0292,lisa.jimenez@college.edu,CSE,1.0,Hackathon,2026-05-12
+REG0293,eugene.stanton@gmail.com,EEE,3.0,Tech Talk,2026-05-03
+REG0294,bobby.gay@college.edu,MECH,1.0,Tech Talk,2026-05-17
+REG0295,james.tucker@gmail.com,ECE,1.0,Code Sprint,2026-05-02
+REG0296,juan.klein@college.edu,ECE,4.0,Workshop,2026-05-13
+REG0297,steven.thornton@yahoo.com,ECE,1.0,Paper Presentation,2026-05-13
+REG0298,jennifer.green@college.edu,IT,2.0,Paper Presentation,2026-05-04
+REG0299,ronald.jimenez@gmail.com,ECE,3.0,Hackathon,2026-05-07
+REG0300,desiree.smith@yahoo.com,EEE,2.0,Paper Presentation,2026-05-04
+REG0301,michelle.little@gmail.com,ECE,2.0,Workshop,2026-05-09
+REG0302,misty.cooper@yahoo.com,ECE,2.0,Workshop,2026-05-08
+REG0303,willie.evans@yahoo.com,IT,1.0,Workshop,2026-05-07
+REG0304,jonathon.herrera@gmail.com,EEE,1.0,Hackathon,2026-05-16
+REG0305,martha.walters@yahoo.com,IT,2.0,Workshop,2026-05-15
+REG0306,melissa.collins@college.edu,ECE,3.0,Hackathon,2026-05-12
+REG0307,donald.gray@college.edu,ECE,3.0,Hackathon,2026-05-15
+REG0308,joann.harrison@gmail.com,MECH,3.0,Paper Presentation,2026-05-11
+REG0309,sonia.rodriguez@gmail.com,CSE,1.0,Hackathon,2026-05-08
+REG0310,thomas.brooks@gmail.com,ECE,2.0,Workshop,2026-05-18
+REG0311,deanna.wilson@yahoo.com,CSE,4.0,Tech Talk,2026-05-15
+REG0312,alexander.wilkinson@yahoo.com,MECH,2.0,Workshop,2026-05-13
+REG0313,james.levine@gmail.com,MECH,2.0,Code Sprint,2026-05-17
+REG0314,pamela.mccoy@college.edu,EEE,2.0,Code Sprint,2026-05-07
+REG0315,jacqueline.rollins@yahoo.com,ECE,3.0,Code Sprint,2026-05-10
+REG0316,samantha.fernandez@gmail.com,CSE,4.0,Workshop,2026-05-07
+REG0317,shannon.wong@gmail.com,ECE,1.0,Code Sprint,2026-05-05
+REG0318,jennifer.barron@gmail.com,ECE,2.0,Code Sprint,2026-05-21
+REG0319,joanna.gutierrez@yahoo.com,CSE,1.0,Tech Talk,2026-05-06
+REG0320,diana.bowen@yahoo.com,IT,4.0,Code Sprint,2026-05-08
+REG0321,nathan.brown@college.edu,MECH,4.0,Paper Presentation,2026-05-12
+REG0322,maria.mcclain@gmail.com,IT,4.0,Hackathon,2026-05-14
+REG0323,timothy.braun@college.edu,EEE,1.0,Hackathon,2026-05-19
+REG0324,amber.medina@gmail.com,CSE,3.0,Paper Presentation,2026-05-10
+REG0325,claudia.cole@college.edu,IT,2.0,Paper Presentation,2026-05-07
+REG0326,lisa.nichols@yahoo.com,CSE,2.0,Hackathon,2026-05-01
+REG0327,kevin.aguilar@college.edu,ECE,2.0,Workshop,2026-05-09
+REG0328,melanie.dean@college.edu,ECE,4.0,Tech Talk,2026-05-20
+REG0329,brandi.mitchell@gmail.com,MECH,3.0,Hackathon,2026-05-18
+REG0330,joe.smith@college.edu,MECH,4.0,Paper Presentation,2026-05-11
+REG0331,kristi.warren@gmail.com,ECE,2.0,Paper Presentation,2026-05-11
+REG0332,garrett.woods@yahoo.com,CSE,4.0,Hackathon,2026-05-14
+REG0333,cynthia.morris@college.edu,IT,3.0,Tech Talk,2026-05-17
+REG0334,john.davis@college.edu,EEE,1.0,Tech Talk,2026-05-15
+REG0335,kathleen.maldonado@college.edu,MECH,2.0,Code Sprint,2026-05-07
+REG0336,stephanie.nixon@yahoo.com,IT,2.0,Hackathon,2026-05-21
+REG0337,randy.gonzales@yahoo.com,CSE,3.0,Workshop,2026-05-15
+REG0338,abigail.vincent@yahoo.com,EEE,3.0,Paper Presentation,2026-05-05
+REG0339,timothy.rodriguez@yahoo.com,IT,1.0,Hackathon,2026-05-01
+REG0340,ann.guzman@gmail.com,MECH,4.0,Workshop,2026-05-18
+REG0341,gregory.lopez@yahoo.com,IT,4.0,Paper Presentation,2026-05-15
+REG0342,andrew.johnson@gmail.com,EEE,3.0,Code Sprint,2026-05-20
+REG0343,joseph.randall@gmail.com,ECE,4.0,Code Sprint,2026-05-05
+REG0344,amber.alvarado@yahoo.com,MECH,2.0,Paper Presentation,2026-05-08
+REG0345,jennifer.perry@yahoo.com,EEE,3.0,Code Sprint,2026-05-14
+REG0346,cheryl.macias@college.edu,EEE,1.0,Paper Presentation,2026-05-13
+REG0347,shawn.sheppard@college.edu,MECH,4.0,Code Sprint,2026-05-04
+REG0348,carrie.ortiz@gmail.com,ECE,3.0,Paper Presentation,2026-05-02
+REG0349,jasmine.chapman@gmail.com,IT,2.0,Workshop,2026-05-21
+REG0350,ryan.lewis@college.edu,EEE,1.0,Code Sprint,2026-05-04
+REG0351,nicholas.schneider@gmail.com,EEE,3.0,Workshop,2026-05-11
+REG0352,alexander.martinez@college.edu,CSE,3.0,Tech Talk,2026-05-09
+REG0353,melissa.edwards@college.edu,IT,2.0,Hackathon,2026-05-10
+REG0354,james.ellis@college.edu,IT,1.0,Workshop,2026-05-21
+REG0355,jeffrey.lee@gmail.com,EEE,4.0,Workshop,2026-05-08
+REG0356,jose.baker@college.edu,MECH,4.0,Tech Talk,2026-05-17
+REG0357,angela.hurley@gmail.com,ECE,4.0,Hackathon,2026-05-02
+REG0358,jessica.medina@yahoo.com,IT,1.0,Workshop,2026-05-01
+REG0359,shaun.johnson@gmail.com,CSE,4.0,Paper Presentation,2026-05-11
+REG0360,joseph.mcclain@college.edu,EEE,4.0,Paper Presentation,2026-05-03
+REG0361,christopher.carter@gmail.com,EEE,1.0,Tech Talk,2026-05-02
+REG0362,terry.white@yahoo.com,CSE,4.0,Hackathon,2026-05-01
+REG0363,richard.price@gmail.com,MECH,4.0,Code Sprint,2026-05-13
+REG0364,haley.oconnor@college.edu,IT,3.0,Tech Talk,2026-05-08
+REG0365,jennifer.crane@yahoo.com,EEE,3.0,Code Sprint,2026-05-18
+REG0366,patrick.robinson@gmail.com,CSE,1.0,Workshop,2026-05-03
+REG0367,frederick.miller@yahoo.com,IT,4.0,Tech Talk,2026-05-08
+REG0368,lisa.juarez@gmail.com,ECE,4.0,Workshop,2026-05-18
+REG0369,becky.smith@gmail.com,MECH,1.0,Workshop,2026-05-14
+REG0370,elizabeth.oconnor@college.edu,IT,2.0,Paper Presentation,2026-05-01
+REG0371,david.lambert@yahoo.com,CSE,1.0,Hackathon,2026-05-20
+REG0372,christina.rodriguez@yahoo.com,CSE,3.0,Code Sprint,2026-05-09
+REG0373,heather.park@gmail.com,MECH,3.0,Hackathon,2026-05-04
+REG0374,michael.hanna@yahoo.com,EEE,4.0,Tech Talk,2026-05-18
+REG0375,alejandro.lewis@college.edu,IT,3.0,Workshop,2026-05-09
+REG0376,james.smith@college.edu,CSE,2.0,Tech Talk,2026-05-06
+REG0377,dylan.mendoza@gmail.com,ECE,1.0,Tech Talk,2026-05-13
+REG0378,stephanie.klein@gmail.com,MECH,3.0,Hackathon,2026-05-05
+REG0379,sharon.payne@college.edu,EEE,1.0,Workshop,2026-05-04
+REG0380,zachary.lee@yahoo.com,CSE,4.0,Tech Talk,2026-05-19
+REG0381,melanie.davis@college.edu,EEE,1.0,Code Sprint,2026-05-12
+REG0382,joshua.cruz@yahoo.com,CSE,3.0,Hackathon,2026-05-02
+REG0383,ashley.martinez@gmail.com,EEE,4.0,Paper Presentation,2026-05-05
+REG0384,amanda.jensen@gmail.com,MECH,4.0,Hackathon,2026-05-04
+REG0385,michael.morrison@yahoo.com,EEE,3.0,Tech Talk,2026-05-10
+REG0386,jesse.santiago@yahoo.com,EEE,2.0,Workshop,2026-05-10
+REG0387,jeffery.garcia@college.edu,MECH,1.0,Tech Talk,2026-05-09
+REG0388,melissa.gonzalez@gmail.com,MECH,3.0,Code Sprint,2026-05-11
+REG0389,brittany.ward@gmail.com,ECE,1.0,Hackathon,2026-05-03
+REG0390,michelle.ballard@college.edu,ECE,2.0,Workshop,2026-05-07
+REG0391,timothy.wallace@gmail.com,EEE,2.0,Hackathon,2026-05-02
+REG0392,courtney.kim@gmail.com,MECH,3.0,Workshop,2026-05-02
+REG0393,tony.martinez@college.edu,EEE,4.0,Paper Presentation,2026-05-20
+REG0394,joseph.cantu@yahoo.com,ECE,3.0,Paper Presentation,2026-05-21
+REG0395,traci.jacobs@college.edu,IT,1.0,Workshop,2026-05-18
+REG0396,abigail.stephens@college.edu,MECH,1.0,Paper Presentation,2026-05-02
+REG0397,christopher.potts@yahoo.com,IT,4.0,Tech Talk,2026-05-20
+REG0398,nicole.jones@gmail.com,EEE,3.0,Code Sprint,2026-05-02
+REG0399,sarah.potter@yahoo.com,ECE,3.0,Code Sprint,2026-05-19
+REG0400,krystal.hubbard@gmail.com,EEE,4.0,Paper Presentation,2026-05-09
+REG0401,melissa.mccullough@gmail.com,IT,4.0,Paper Presentation,2026-05-03
+REG0402,melissa.wood@yahoo.com,MECH,3.0,Paper Presentation,2026-05-11
+REG0403,kimberly.dillon@yahoo.com,EEE,2.0,Workshop,2026-05-13
+REG0404,christopher.logan@gmail.com,EEE,1.0,Hackathon,2026-05-01
+REG0405,nicole.miranda@college.edu,ECE,1.0,Paper Presentation,2026-05-04
+REG0406,daniel.johnston@gmail.com,MECH,4.0,Tech Talk,2026-05-07
+REG0407,ebony.hess@yahoo.com,ECE,1.0,Paper Presentation,2026-05-09
+REG0408,amanda.wolf@yahoo.com,EEE,4.0,Code Sprint,2026-05-01
+REG0409,lonnie.rodriguez@yahoo.com,CSE,1.0,Code Sprint,2026-05-16
+REG0410,gerald.harris@yahoo.com,CSE,3.0,Tech Talk,2026-05-01
+REG0411,craig.nolan@gmail.com,MECH,1.0,Tech Talk,2026-05-21
+REG0412,yolanda.mclaughlin@gmail.com,IT,4.0,Workshop,2026-05-04
+REG0413,bryan.rodriguez@college.edu,CSE,2.0,Paper Presentation,2026-05-19
+REG0414,taylor.johnson@gmail.com,IT,2.0,Hackathon,2026-05-13
+REG0415,jose.joseph@yahoo.com,ECE,1.0,Workshop,2026-05-17
+REG0416,jasmine.howard@yahoo.com,MECH,1.0,Tech Talk,2026-05-01
+REG0417,corey.spencer@gmail.com,IT,2.0,Hackathon,2026-05-21
+REG0418,timothy.perez@gmail.com,EEE,3.0,Paper Presentation,2026-05-04
+REG0419,derrick.chung@yahoo.com,CSE,4.0,Hackathon,2026-05-18
+REG0420,dana.contreras@college.edu,EEE,1.0,Code Sprint,2026-05-18
+REG0421,kimberly.macdonald@gmail.com,MECH,2.0,Code Sprint,2026-05-08
+REG0422,daniel.myers@college.edu,MECH,2.0,Hackathon,2026-05-09
+REG0423,johnny.perkins@college.edu,ECE,4.0,Workshop,2026-05-06
+REG0424,christopher.fowler@gmail.com,ECE,4.0,Paper Presentation,2026-05-17
+REG0425,jacqueline.andrews@gmail.com,IT,2.0,Code Sprint,2026-05-16
+REG0426,courtney.moreno@gmail.com,EEE,2.0,Code Sprint,2026-05-15
+REG0427,stephanie.johnson@yahoo.com,MECH,4.0,Paper Presentation,2026-05-18
+REG0428,connie.cook@college.edu,MECH,2.0,Hackathon,2026-05-20
+REG0429,jason.collins@college.edu,ECE,1.0,Workshop,2026-05-06
+REG0430,jennifer.ortiz@yahoo.com,MECH,4.0,Code Sprint,2026-05-19
+REG0431,suzanne.vargas@college.edu,ECE,1.0,Hackathon,2026-05-13
+REG0432,michael.gonzalez@gmail.com,EEE,2.0,Tech Talk,2026-05-15
+REG0433,karen.brock@yahoo.com,EEE,3.0,Code Sprint,2026-05-01
+REG0434,cynthia.smith@yahoo.com,CSE,3.0,Hackathon,2026-05-11
+REG0435,melanie.johnson@college.edu,EEE,4.0,Code Sprint,2026-05-10
+REG0436,rebecca.kelly@gmail.com,EEE,1.0,Code Sprint,2026-05-19
+REG0437,steven.bowers@yahoo.com,IT,1.0,Code Sprint,2026-05-17
+REG0438,laurie.blair@college.edu,CSE,2.0,Tech Talk,2026-05-06
+REG0439,cynthia.moore@college.edu,MECH,4.0,Hackathon,2026-05-07
+REG0440,susan.turner@college.edu,MECH,3.0,Hackathon,2026-05-04
+REG0441,dennis.young@yahoo.com,ECE,1.0,Hackathon,2026-05-16
+REG0442,tami.johnson@college.edu,IT,2.0,Hackathon,2026-05-08
+REG0443,cassie.wallace@gmail.com,IT,2.0,Workshop,2026-05-12
+REG0444,patrick.sims@gmail.com,IT,4.0,Hackathon,2026-05-09
+REG0445,kristy.galloway@yahoo.com,IT,2.0,Code Sprint,2026-05-03
+REG0446,kenneth.meza@college.edu,EEE,4.0,Code Sprint,2026-05-21
+REG0447,sandra.dennis@college.edu,ECE,3.0,Hackathon,2026-05-07
+REG0448,emily.dominguez@yahoo.com,IT,1.0,Paper Presentation,2026-05-20
+REG0449,david.crosby@gmail.com,EEE,4.0,Tech Talk,2026-05-13
+REG0450,sara.garrison@college.edu,CSE,2.0,Paper Presentation,2026-05-15
+REG0451,james.harper@yahoo.com,IT,2.0,Code Sprint,2026-05-21
+REG0452,gregory.price@yahoo.com,CSE,3.0,Paper Presentation,2026-05-15
+REG0453,kelly.rollins@yahoo.com,MECH,3.0,Hackathon,2026-05-16
+REG0454,charles.miller@gmail.com,MECH,3.0,Hackathon,2026-05-05
+REG0455,michael.garcia@yahoo.com,ECE,3.0,Paper Presentation,2026-05-02
+REG0456,jessica.dixon@gmail.com,IT,2.0,Workshop,2026-05-07
+REG0457,crystal.hopkins@yahoo.com,IT,1.0,Code Sprint,2026-05-02
+REG0458,amanda.williams@yahoo.com,MECH,1.0,Workshop,2026-05-12
+REG0459,ryan.edwards@yahoo.com,CSE,3.0,Hackathon,2026-05-12
+REG0460,laura.juarez@college.edu,MECH,4.0,Paper Presentation,2026-05-05
+REG0461,heather.chung@college.edu,CSE,1.0,Tech Talk,2026-05-14
+REG0462,jacqueline.townsend@gmail.com,EEE,4.0,Code Sprint,2026-05-06
+REG0463,joseph.young@college.edu,ECE,1.0,Workshop,2026-05-01
+REG0464,hannah.blackwell@yahoo.com,IT,3.0,Workshop,2026-05-03
+REG0465,jeffrey.moran@gmail.com,EEE,1.0,Workshop,2026-05-05
+REG0466,lance.howard@college.edu,IT,2.0,Hackathon,2026-05-09
+REG0467,marissa.klein@college.edu,EEE,3.0,Code Sprint,2026-05-08
+REG0468,jennifer.mcclure@yahoo.com,CSE,1.0,Code Sprint,2026-05-16
+REG0469,jason.cervantes@college.edu,ECE,3.0,Tech Talk,2026-05-02
+REG0470,jeff.lewis@college.edu,IT,2.0,Paper Presentation,2026-05-20
+REG0471,dale.parker@yahoo.com,IT,2.0,Workshop,2026-05-19
+REG0472,natalie.grant@yahoo.com,ECE,2.0,Paper Presentation,2026-05-09
+REG0473,amy.murphy@gmail.com,IT,1.0,Workshop,2026-05-15
+REG0474,christopher.mccarty@yahoo.com,IT,2.0,Hackathon,2026-05-05
+REG0475,david.brown@college.edu,CSE,3.0,Code Sprint,2026-05-10
+REG0476,andrea.oconnor@college.edu,IT,3.0,Workshop,2026-05-16
+REG0477,lucas.smith@gmail.com,IT,1.0,Code Sprint,2026-05-14
+REG0478,spencer.fisher@yahoo.com,MECH,4.0,Tech Talk,2026-05-10
+REG0479,stephanie.solomon@college.edu,EEE,4.0,Workshop,2026-05-03
+REG0480,teresa.johnson@yahoo.com,EEE,1.0,Code Sprint,2026-05-11
+REG0481,stacy.mendez@gmail.com,EEE,1.0,Hackathon,2026-05-20
+REG0482,traci.fisher@gmail.com,EEE,1.0,Paper Presentation,2026-05-19
+REG0483,gary.andrews@gmail.com,MECH,2.0,Tech Talk,2026-05-11
+REG0484,debra.mullins@college.edu,EEE,3.0,Tech Talk,2026-05-16
+REG0485,tracy.walton@gmail.com,IT,3.0,Hackathon,2026-05-10
+REG0486,taylor.arnold@yahoo.com,EEE,3.0,Tech Talk,2026-05-10
+REG0487,andrew.roberson@college.edu,IT,4.0,Paper Presentation,2026-05-02
+REG0488,gregory.ochoa@gmail.com,IT,2.0,Hackathon,2026-05-20
+REG0489,charles.evans@yahoo.com,IT,4.0,Paper Presentation,2026-05-09
+REG0490,elizabeth.collins@college.edu,CSE,3.0,Tech Talk,2026-05-13
+REG0491,daniel.medina@yahoo.com,IT,2.0,Paper Presentation,2026-05-19
+REG0492,bridget.smith@gmail.com,EEE,2.0,Paper Presentation,2026-05-10
+REG0493,karen.anderson@college.edu,CSE,1.0,Hackathon,2026-05-13
+REG0494,scott.rodriguez@gmail.com,ECE,4.0,Code Sprint,2026-05-18
+REG0495,daniel.carter@yahoo.com,ECE,2.0,Hackathon,2026-05-16
+REG0496,madison.chavez@gmail.com,IT,2.0,Workshop,2026-05-18
+REG0497,sergio.wilson@college.edu,CSE,4.0,Workshop,2026-05-03
+REG0498,brandi.peters@college.edu,EEE,2.0,Paper Presentation,2026-05-05
+REG0499,brian.morris@college.edu,MECH,3.0,Hackathon,2026-05-13
+REG0500,melinda.holmes@yahoo.com,CSE,3.0,Tech Talk,2026-05-01
+REG0501,rachael.steele@college.edu,ECE,3.0,Workshop,2026-05-05
+REG0502,kayla.austin@college.edu,CSE,4.0,Code Sprint,2026-05-21
+REG0503,tyler.clark@college.edu,EEE,1.0,Hackathon,2026-05-19
+REG0504,richard.hill@yahoo.com,CSE,3.0,Paper Presentation,2026-05-09
+REG0505,mark.perkins@college.edu,MECH,3.0,Paper Presentation,2026-05-21
+REG0506,joshua.martin@yahoo.com,EEE,4.0,Workshop,2026-05-04
+REG0507,melinda.leon@gmail.com,ECE,4.0,Paper Presentation,2026-05-07
+REG0508,charles.price@gmail.com,IT,3.0,Code Sprint,2026-05-19
+REG0509,kathleen.harding@yahoo.com,CSE,1.0,Tech Talk,2026-05-14
+REG0510,patricia.olson@yahoo.com,CSE,4.0,Workshop,2026-05-21
+REG0511,daniel.atkins@college.edu,ECE,3.0,Paper Presentation,2026-05-21
+REG0512,amanda.harvey@yahoo.com,ECE,2.0,Paper Presentation,2026-05-03
+REG0513,scott.graham@yahoo.com,EEE,1.0,Code Sprint,2026-05-14
+REG0514,kristine.bradley@yahoo.com,EEE,1.0,Tech Talk,2026-05-05
+REG0515,brandon.riley@gmail.com,CSE,2.0,Hackathon,2026-05-04
+REG0516,joshua.hill@college.edu,IT,1.0,Tech Talk,2026-05-20
+REG0517,shelly.robinson@yahoo.com,EEE,2.0,Tech Talk,2026-05-11
+REG0518,christina.welch@yahoo.com,ECE,4.0,Hackathon,2026-05-07
+REG0519,kimberly.graham@yahoo.com,MECH,2.0,Paper Presentation,2026-05-19
+REG0520,derrick.parks@yahoo.com,EEE,2.0,Tech Talk,2026-05-18
+REG0521,elizabeth.rodgers@college.edu,ECE,4.0,Code Sprint,2026-05-08
+REG0522,shawn.wheeler@college.edu,IT,3.0,Hackathon,2026-05-03
+REG0523,james.harding@yahoo.com,IT,2.0,Workshop,2026-05-06
+REG0524,stephanie.thompson@college.edu,EEE,1.0,Hackathon,2026-05-16
+REG0525,melissa.olson@gmail.com,IT,1.0,Code Sprint,2026-05-06
+REG0526,yolanda.clark@gmail.com,EEE,2.0,Paper Presentation,2026-05-04
+REG0527,marie.mitchell@college.edu,IT,2.0,Paper Presentation,2026-05-11
+REG0528,jerome.robinson@gmail.com,IT,1.0,Code Sprint,2026-05-04
+REG0529,brian.osborn@gmail.com,ECE,3.0,Workshop,2026-05-21
+REG0530,holly.ibarra@college.edu,EEE,2.0,Tech Talk,2026-05-13
+REG0531,wendy.ortega@gmail.com,EEE,2.0,Code Sprint,2026-05-03
+REG0532,melissa.english@gmail.com,MECH,3.0,Hackathon,2026-05-02
+REG0533,christine.haney@gmail.com,ECE,3.0,Code Sprint,2026-05-13
+REG0534,brittney.english@gmail.com,IT,2.0,Paper Presentation,2026-05-11
+REG0535,ana.benton@yahoo.com,CSE,1.0,Paper Presentation,2026-05-06
+REG0536,john.barron@gmail.com,IT,2.0,Hackathon,2026-05-16
+REG0537,derrick.rivera@gmail.com,EEE,4.0,Code Sprint,2026-05-16
+REG0538,jennifer.jacobs@college.edu,IT,1.0,Hackathon,2026-05-01
+REG0539,eric.gomez@college.edu,MECH,4.0,Workshop,2026-05-15
+REG0540,beth.johnson@college.edu,CSE,3.0,Paper Presentation,2026-05-03
+REG0541,stacy.butler@gmail.com,ECE,4.0,Code Sprint,2026-05-06
+REG0542,brandon.martinez@gmail.com,MECH,2.0,Workshop,2026-05-01
+REG0543,david.johnson@college.edu,ECE,3.0,Tech Talk,2026-05-15
+REG0544,david.velasquez@college.edu,ECE,3.0,Tech Talk,2026-05-13
+REG0545,elizabeth.wood@yahoo.com,IT,1.0,Hackathon,2026-05-15
+REG0546,douglas.miller@yahoo.com,EEE,3.0,Paper Presentation,2026-05-08
+REG0547,chloe.moore@gmail.com,ECE,3.0,Workshop,2026-05-06
+REG0548,tanner.patel@gmail.com,CSE,4.0,Code Sprint,2026-05-05
+REG0549,debra.cummings@yahoo.com,EEE,3.0,Workshop,2026-05-06
+REG0550,adam.munoz@college.edu,IT,4.0,Workshop,2026-05-02
+REG0551,christian.rojas@college.edu,ECE,2.0,Workshop,2026-05-18
+REG0552,rebecca.jones@college.edu,CSE,3.0,Workshop,2026-05-16
+REG0553,david.thomas@yahoo.com,IT,1.0,Workshop,2026-05-11
+REG0554,mia.richmond@gmail.com,CSE,3.0,Hackathon,2026-05-06
+REG0555,sean.moon@yahoo.com,EEE,3.0,Workshop,2026-05-01
+REG0556,william.briggs@gmail.com,CSE,2.0,Workshop,2026-05-02
+REG0557,william.moore@gmail.com,CSE,4.0,Paper Presentation,2026-05-09
+REG0558,dillon.schmitt@gmail.com,IT,2.0,Code Sprint,2026-05-12
+REG0559,amy.bell@yahoo.com,EEE,3.0,Hackathon,2026-05-11
+REG0560,margaret.ford@yahoo.com,EEE,1.0,Hackathon,2026-05-21
+REG0561,brent.calhoun@yahoo.com,MECH,4.0,Paper Presentation,2026-05-15
+REG0562,julia.huang@college.edu,CSE,3.0,Code Sprint,2026-05-08
+REG0563,michael.brown@gmail.com,MECH,2.0,Paper Presentation,2026-05-14
+REG0564,thomas.atkinson@college.edu,ECE,1.0,Code Sprint,2026-05-04
+REG0565,pamela.young@yahoo.com,IT,4.0,Paper Presentation,2026-05-09
+REG0566,megan.brown@yahoo.com,EEE,1.0,Workshop,2026-05-12
+REG0567,michael.benson@yahoo.com,ECE,3.0,Hackathon,2026-05-01
+REG0568,crystal.evans@gmail.com,CSE,2.0,Paper Presentation,2026-05-17
+REG0569,tammy.grant@yahoo.com,MECH,3.0,Hackathon,2026-05-08
+REG0570,lindsey.jordan@college.edu,IT,4.0,Tech Talk,2026-05-06
+REG0571,jimmy.randolph@gmail.com,IT,4.0,Code Sprint,2026-05-12
+REG0572,joseph.lester@college.edu,EEE,4.0,Paper Presentation,2026-05-01
+REG0573,alisha.morrow@gmail.com,IT,4.0,Tech Talk,2026-05-02
+REG0574,dean.klein@gmail.com,CSE,2.0,Paper Presentation,2026-05-14
+REG0575,jessica.sullivan@gmail.com,EEE,3.0,Tech Talk,2026-05-09
+REG0576,elizabeth.mcgee@gmail.com,EEE,4.0,Paper Presentation,2026-05-09
+REG0577,amanda.green@gmail.com,IT,2.0,Tech Talk,2026-05-14
+REG0578,katie.ortega@gmail.com,MECH,1.0,Workshop,2026-05-19
+REG0579,frank.barker@gmail.com,EEE,4.0,Workshop,2026-05-11
+REG0580,christine.howell@college.edu,IT,3.0,Workshop,2026-05-21
+REG0581,john.smith@yahoo.com,EEE,3.0,Paper Presentation,2026-05-06
+REG0582,michael.anderson@yahoo.com,CSE,1.0,Tech Talk,2026-05-07
+REG0583,melissa.moses@college.edu,IT,4.0,Code Sprint,2026-05-13
+REG0584,chelsey.ward@yahoo.com,EEE,3.0,Code Sprint,2026-05-13
+REG0585,lori.salinas@gmail.com,IT,4.0,Workshop,2026-05-01
+REG0586,thomas.myers@gmail.com,IT,3.0,Code Sprint,2026-05-13
+REG0587,alexis.lam@gmail.com,ECE,3.0,Tech Talk,2026-05-05
+REG0588,james.bartlett@yahoo.com,CSE,2.0,Paper Presentation,2026-05-10
+REG0589,courtney.benjamin@college.edu,EEE,4.0,Tech Talk,2026-05-19
+REG0590,jessica.banks@yahoo.com,CSE,3.0,Paper Presentation,2026-05-17
+REG0591,larry.leonard@yahoo.com,CSE,2.0,Hackathon,2026-05-16
+REG0592,jason.smith@college.edu,IT,3.0,Workshop,2026-05-03
+REG0593,thomas.stone@gmail.com,IT,1.0,Workshop,2026-05-19
+REG0594,patricia.stewart@gmail.com,EEE,4.0,Paper Presentation,2026-05-20
+REG0595,tracy.olsen@gmail.com,ECE,4.0,Hackathon,2026-05-09
+REG0596,matthew.wall@yahoo.com,CSE,2.0,Hackathon,2026-05-03
+REG0597,aaron.herrera@gmail.com,EEE,3.0,Code Sprint,2026-05-05
+REG0598,jennifer.floyd@yahoo.com,IT,1.0,Workshop,2026-05-05
+REG0599,kayla.king@gmail.com,ECE,1.0,Workshop,2026-05-04
+REG0600,christine.mann@yahoo.com,CSE,4.0,Paper Presentation,2026-05-12
+REG0601,mary@gmail.com,MECH,1.0,Hackathon,2026-05-15
+REG0602,invalidmail,123,5.0,Tech Talk,
+REG0603,student@random.org,MECH,4.0,Gaming,
+REG0604,,MECH,5.0,Tech Talk,invalid_date
+REG0605,,BIO,,Gaming,
+REG0606,james@gmail.com,CIVIL,1.0,Hackathon,2026-05-15
+REG0607,invalidmail,MECH,-1.0,AI Meet,2026-05-15
+REG0608,brandon@gmail.com,123,5.0,,20/20/2026
+REG0609,invalidmail,CSE,2.0,Tech Talk,
+,missingatsymbol.com,IT,0.0,Code Sprint,2026-05-15
+REG0611,susan@gmail.com,BIO,5.0,Paper Presentation,2026-05-15
+REG0612,,AI,2.0,Gaming,
+REG0613,missingatsymbol.com,CSE,,Code Sprint,invalid_date
+REG0614,missingatsymbol.com,ECE,0.0,Gaming,2026-05-15
+REG0615,missingatsymbol.com,BIO,1.0,Dance,
+REG0616,missingatsymbol.com,IT,6.0,,
+REG0617,invalidmail,CIVIL,5.0,AI Meet,invalid_date
+REG0618,,CSE,5.0,Tech Talk,
+REG0619,student@random.org,ECE,6.0,Gaming,2026-05-15
+,maria@gmail.com,EEE,3.0,,
+REG0621,lauren@gmail.com,AI,-1.0,Gaming,2026-05-15
+REG0622,,CIVIL,-1.0,,
+REG0623,missingatsymbol.com,CIVIL,3.0,AI Meet,20/20/2026
+REG0624,missingatsymbol.com,ECE,5.0,Paper Presentation,
+REG0625,,CSE,6.0,Tech Talk,
+REG0626,missingatsymbol.com,IT,5.0,AI Meet,
+REG0627,invalidmail,AI,2.0,,20/20/2026
+REG0628,,AI,3.0,AI Meet,2026-05-15
+REG0629,student@random.org,MECH,3.0,AI Meet,2026-05-15
+,invalidmail,BIO,-1.0,Gaming,invalid_date
+REG0631,missingatsymbol.com,EEE,5.0,Gaming,20/20/2026
+REG0632,student@random.org,CIVIL,6.0,Hackathon,2026-05-15
+REG0633,student@random.org,,3.0,AI Meet,20/20/2026
+REG0634,,AI,,Gaming,invalid_date
+REG0635,melissa@gmail.com,AI,-1.0,Workshop,20/20/2026
+REG0636,student@random.org,MECH,2.0,Hackathon,20/20/2026
+REG0637,yvonne@gmail.com,ECE,1.0,Code Sprint,invalid_date
+REG0638,natalie@gmail.com,AI,4.0,AI Meet,2026-05-15
+REG0639,michelle@gmail.com,CSE,0.0,Code Sprint,invalid_date
+,missingatsymbol.com,IT,3.0,Gaming,invalid_date
+REG0641,missingatsymbol.com,,4.0,Dance,invalid_date
+REG0642,invalidmail,CSE,4.0,Paper Presentation,
+REG0643,michael@gmail.com,123,1.0,AI Meet,invalid_date
+REG0644,student@random.org,IT,,Hackathon,20/20/2026
+REG0645,bryan@gmail.com,MECH,-1.0,Hackathon,2026-05-15
+REG0646,abigail@gmail.com,EEE,1.0,Dance,invalid_date
+REG0647,invalidmail,EEE,4.0,Paper Presentation,invalid_date
+REG0648,christopher@gmail.com,AI,-1.0,Workshop,20/20/2026
+REG0649,,IT,1.0,AI Meet,2026-05-15
+,missingatsymbol.com,CIVIL,6.0,Tech Talk,20/20/2026
+REG0651,erica@gmail.com,MECH,2.0,Paper Presentation,
+REG0652,missingatsymbol.com,,6.0,Paper Presentation,invalid_date
+REG0653,missingatsymbol.com,123,,Workshop,
+REG0654,monica@gmail.com,IT,1.0,Code Sprint,2026-05-15
+REG0655,student@random.org,IT,-1.0,Workshop,invalid_date
+REG0656,missingatsymbol.com,AI,0.0,Workshop,
+REG0657,,BIO,2.0,Paper Presentation,2026-05-15
+REG0658,,MECH,2.0,Paper Presentation,invalid_date
+REG0659,missingatsymbol.com,CIVIL,0.0,Paper Presentation,
+,,ECE,6.0,Dance,2026-05-15
+REG0661,brittany@gmail.com,IT,3.0,Tech Talk,20/20/2026
+REG0662,student@random.org,MECH,4.0,Code Sprint,
+REG0663,student@random.org,ECE,2.0,Paper Presentation,20/20/2026
+REG0664,missingatsymbol.com,123,3.0,Hackathon,20/20/2026
+REG0665,missingatsymbol.com,EEE,3.0,Workshop,invalid_date
+REG0666,student@random.org,CIVIL,0.0,Gaming,2026-05-15
+REG0667,darin@gmail.com,CSE,6.0,Gaming,invalid_date
+REG0668,daniel@gmail.com,CSE,5.0,,
+REG0669,missingatsymbol.com,ECE,,Tech Talk,invalid_date
+,michael@gmail.com,CSE,2.0,Hackathon,2026-05-15
+REG0671,missingatsymbol.com,CIVIL,0.0,Hackathon,invalid_date
+REG0672,linda@gmail.com,,-1.0,Workshop,20/20/2026
+REG0673,,AI,4.0,,2026-05-15
+REG0674,missingatsymbol.com,MECH,5.0,,invalid_date
+REG0675,thomas@gmail.com,AI,6.0,Hackathon,invalid_date
+REG0676,jason@gmail.com,BIO,1.0,Tech Talk,
+REG0677,alexis@gmail.com,IT,6.0,Code Sprint,
+REG0678,,,1.0,AI Meet,
+REG0679,invalidmail,MECH,0.0,Workshop,
+,joshua@gmail.com,EEE,-1.0,Dance,2026-05-15
+REG0681,megan@gmail.com,EEE,0.0,Workshop,
+REG0682,missingatsymbol.com,MECH,6.0,Paper Presentation,2026-05-15
+REG0683,missingatsymbol.com,IT,3.0,Dance,invalid_date
+REG0684,student@random.org,,5.0,AI Meet,
+REG0685,jennifer@gmail.com,IT,1.0,Workshop,
+REG0686,,MECH,5.0,Paper Presentation,invalid_date
+REG0687,emma@gmail.com,MECH,5.0,Gaming,20/20/2026
+REG0688,student@random.org,BIO,4.0,Paper Presentation,invalid_date
+REG0689,,IT,6.0,Hackathon,invalid_date
+,,ECE,3.0,Code Sprint,2026-05-15
+REG0691,michael@gmail.com,ECE,0.0,Workshop,2026-05-15
+REG0692,missingatsymbol.com,,1.0,Gaming,20/20/2026
+REG0693,,BIO,6.0,Paper Presentation,
+REG0694,missingatsymbol.com,BIO,,Hackathon,20/20/2026
+REG0695,,IT,5.0,Dance,20/20/2026
+REG0696,student@random.org,MECH,2.0,,20/20/2026
+REG0697,missingatsymbol.com,AI,3.0,Gaming,20/20/2026
+REG0698,invalidmail,,0.0,Tech Talk,20/20/2026
+REG0699,,BIO,6.0,Code Sprint,2026-05-15
+,,IT,3.0,AI Meet,
+REG0701,missingatsymbol.com,AI,,AI Meet,20/20/2026
+REG0702,,CSE,4.0,AI Meet,invalid_date
+REG0703,student@random.org,,5.0,Hackathon,2026-05-15
+REG0704,benjamin@gmail.com,ECE,-1.0,,
+REG0705,missingatsymbol.com,CIVIL,3.0,Tech Talk,2026-05-15
+REG0706,missingatsymbol.com,123,0.0,Code Sprint,2026-05-15
+REG0707,invalidmail,ECE,4.0,Gaming,invalid_date
+REG0708,,CIVIL,-1.0,Paper Presentation,
+REG0709,missingatsymbol.com,ECE,-1.0,AI Meet,2026-05-15
+,student@random.org,AI,6.0,Gaming,invalid_date
+REG0711,missingatsymbol.com,CIVIL,1.0,Paper Presentation,2026-05-15
+REG0712,invalidmail,MECH,6.0,,20/20/2026
+REG0713,missingatsymbol.com,,5.0,Tech Talk,20/20/2026
+REG0714,,IT,,Dance,
+REG0715,student@random.org,123,3.0,Workshop,
+REG0716,student@random.org,AI,-1.0,Tech Talk,2026-05-15
+REG0717,missingatsymbol.com,ECE,3.0,Hackathon,2026-05-15
+REG0718,jordan@gmail.com,IT,6.0,AI Meet,invalid_date
+REG0719,amber@gmail.com,,4.0,Gaming,2026-05-15
+,missingatsymbol.com,CSE,5.0,Hackathon,invalid_date
+REG0721,gregory@gmail.com,EEE,5.0,Tech Talk,
+REG0722,invalidmail,AI,4.0,Code Sprint,2026-05-15
+REG0723,mary@gmail.com,CIVIL,1.0,Paper Presentation,
+REG0724,student@random.org,MECH,0.0,Workshop,2026-05-15
+REG0725,missingatsymbol.com,BIO,-1.0,Tech Talk,invalid_date
+REG0726,student@random.org,BIO,-1.0,Dance,invalid_date
+REG0727,invalidmail,MECH,0.0,Code Sprint,
+REG0728,student@random.org,EEE,1.0,Paper Presentation,2026-05-15
+REG0729,student@random.org,BIO,4.0,Dance,2026-05-15
+,,MECH,,Workshop,invalid_date
+REG0731,,AI,-1.0,Paper Presentation,invalid_date
+REG0732,missingatsymbol.com,CSE,6.0,Paper Presentation,
+REG0733,michelle@gmail.com,CSE,3.0,Hackathon,2026-05-15
+REG0734,leslie@gmail.com,EEE,6.0,Code Sprint,2026-05-15
+REG0735,invalidmail,MECH,6.0,AI Meet,2026-05-15
+REG0736,invalidmail,ECE,4.0,Gaming,20/20/2026
+REG0737,,EEE,5.0,Code Sprint,
+REG0738,student@random.org,AI,3.0,Workshop,20/20/2026
+REG0739,missingatsymbol.com,,-1.0,,20/20/2026
+,missingatsymbol.com,CIVIL,-1.0,Paper Presentation,20/20/2026
+REG0741,student@random.org,AI,5.0,Tech Talk,2026-05-15
+REG0742,robert@gmail.com,CSE,-1.0,Workshop,
+REG0743,,CIVIL,,Workshop,invalid_date
+REG0744,matthew@gmail.com,,4.0,Dance,
+REG0745,katie@gmail.com,EEE,0.0,Paper Presentation,
+REG0746,invalidmail,,6.0,Paper Presentation,2026-05-15
+REG0747,student@random.org,IT,0.0,AI Meet,20/20/2026
+REG0748,student@random.org,CSE,,Paper Presentation,
+REG0749,,123,-1.0,Hackathon,
+,student@random.org,BIO,1.0,Hackathon,invalid_date
+REG0751,,CIVIL,3.0,,2026-05-15
+REG0752,missingatsymbol.com,CIVIL,-1.0,AI Meet,20/20/2026
+REG0753,julie@gmail.com,123,2.0,AI Meet,
+REG0754,,IT,,Dance,
+REG0755,missingatsymbol.com,BIO,0.0,Dance,20/20/2026
+REG0756,dwayne@gmail.com,CIVIL,2.0,Tech Talk,
+REG0757,anthony@gmail.com,IT,5.0,Hackathon,20/20/2026
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026
+REG0759,michael@gmail.com,123,-1.0,Gaming,2026-05-15
+,missingatsymbol.com,123,6.0,AI Meet,
+REG0761,invalidmail,CIVIL,5.0,Code Sprint,
+REG0762,missingatsymbol.com,EEE,0.0,AI Meet,invalid_date
+REG0763,student@random.org,AI,-1.0,AI Meet,20/20/2026
+REG0764,student@random.org,IT,3.0,Workshop,2026-05-15
+REG0765,,CIVIL,0.0,Dance,20/20/2026
+REG0766,missingatsymbol.com,MECH,2.0,Hackathon,2026-05-15
+REG0767,student@random.org,EEE,4.0,Paper Presentation,20/20/2026
+REG0768,missingatsymbol.com,ECE,4.0,Workshop,2026-05-15
+REG0769,student@random.org,CIVIL,-1.0,Dance,20/20/2026
+,student@random.org,CIVIL,3.0,Dance,
+REG0771,student@random.org,ECE,1.0,Tech Talk,
+REG0772,crystal@gmail.com,,4.0,AI Meet,20/20/2026
+REG0773,phillip@gmail.com,EEE,0.0,Code Sprint,2026-05-15
+REG0774,invalidmail,123,6.0,Paper Presentation,
+REG0775,student@random.org,CIVIL,-1.0,Workshop,
+REG0776,invalidmail,CIVIL,1.0,Code Sprint,invalid_date
+REG0777,,IT,5.0,Paper Presentation,
+REG0778,matthew@gmail.com,CSE,6.0,AI Meet,
+REG0779,matthew@gmail.com,123,3.0,Code Sprint,
+,invalidmail,EEE,3.0,Paper Presentation,2026-05-15
+REG0781,missingatsymbol.com,,0.0,Gaming,invalid_date
+REG0782,missingatsymbol.com,,0.0,Dance,invalid_date
+REG0783,student@random.org,CSE,3.0,Dance,invalid_date
+REG0784,christopher@gmail.com,123,5.0,,20/20/2026
+REG0785,student@random.org,MECH,4.0,Workshop,invalid_date
+REG0786,invalidmail,BIO,5.0,AI Meet,20/20/2026
+REG0787,missingatsymbol.com,,4.0,Code Sprint,20/20/2026
+REG0788,student@random.org,IT,5.0,AI Meet,invalid_date
+REG0789,alexa@gmail.com,123,3.0,Paper Presentation,20/20/2026
+,invalidmail,MECH,1.0,Paper Presentation,invalid_date
+REG0791,jeffrey@gmail.com,ECE,6.0,,
+REG0792,invalidmail,CIVIL,2.0,Hackathon,2026-05-15
+REG0793,student@random.org,CSE,6.0,Dance,
+REG0794,student@random.org,123,2.0,,invalid_date
+REG0795,invalidmail,123,5.0,Tech Talk,
+REG0796,,ECE,6.0,AI Meet,2026-05-15
+REG0797,invalidmail,CIVIL,2.0,AI Meet,2026-05-15
+REG0798,student@random.org,CSE,0.0,Hackathon,20/20/2026
+REG0799,,IT,,Tech Talk,2026-05-15
+,missingatsymbol.com,CSE,0.0,Code Sprint,2026-05-15
+REG0801,missingatsymbol.com,ECE,-1.0,Gaming,invalid_date
+REG0802,,CSE,2.0,Code Sprint,invalid_date
+REG0803,,EEE,5.0,Tech Talk,20/20/2026
+REG0804,,123,4.0,Workshop,20/20/2026
+REG0805,,EEE,5.0,Dance,invalid_date
+REG0806,invalidmail,BIO,,Tech Talk,
+REG0807,invalidmail,MECH,3.0,Paper Presentation,
+REG0808,juan@gmail.com,ECE,-1.0,Gaming,2026-05-15
+REG0809,missingatsymbol.com,AI,1.0,Gaming,invalid_date
+,invalidmail,CIVIL,1.0,Hackathon,20/20/2026
+REG0811,invalidmail,CIVIL,4.0,,
+REG0812,kristin@gmail.com,MECH,-1.0,Hackathon,2026-05-15
+REG0813,,CSE,0.0,Workshop,2026-05-15
+REG0814,invalidmail,IT,6.0,Paper Presentation,2026-05-15
+REG0815,missingatsymbol.com,AI,6.0,AI Meet,
+REG0816,invalidmail,IT,2.0,Hackathon,invalid_date
+REG0817,missingatsymbol.com,EEE,0.0,Tech Talk,
+REG0818,,CSE,0.0,Dance,
+REG0819,invalidmail,,,,20/20/2026
+,invalidmail,BIO,3.0,Code Sprint,2026-05-15
+REG0821,missingatsymbol.com,EEE,-1.0,Code Sprint,
+REG0822,,EEE,3.0,Dance,
+REG0823,shannon@gmail.com,CIVIL,-1.0,Workshop,invalid_date
+REG0824,student@random.org,EEE,6.0,Paper Presentation,invalid_date
+REG0825,invalidmail,CSE,3.0,Paper Presentation,20/20/2026
+REG0826,jason@gmail.com,BIO,3.0,Paper Presentation,
+REG0827,missingatsymbol.com,BIO,2.0,Code Sprint,2026-05-15
+REG0828,invalidmail,,3.0,Workshop,invalid_date
+REG0829,nancy@gmail.com,BIO,3.0,Dance,2026-05-15
+,missingatsymbol.com,,,Workshop,20/20/2026
+REG0831,katelyn@gmail.com,AI,5.0,Workshop,
+REG0832,,AI,3.0,Tech Talk,2026-05-15
+REG0833,,EEE,-1.0,Tech Talk,2026-05-15
+REG0834,invalidmail,EEE,0.0,AI Meet,2026-05-15
+REG0835,tammy@gmail.com,BIO,2.0,Workshop,invalid_date
+REG0836,invalidmail,BIO,,AI Meet,invalid_date
+REG0837,invalidmail,BIO,,Paper Presentation,invalid_date
+REG0838,student@random.org,CSE,-1.0,Tech Talk,invalid_date
+REG0839,manuel@gmail.com,IT,4.0,Workshop,
+,student@random.org,BIO,4.0,Gaming,2026-05-15
+REG0841,kenneth@gmail.com,123,2.0,Workshop,invalid_date
+REG0842,missingatsymbol.com,IT,4.0,Paper Presentation,invalid_date
+REG0843,,123,1.0,Paper Presentation,20/20/2026
+REG0844,student@random.org,BIO,,Dance,20/20/2026
+REG0845,,AI,1.0,Dance,
+REG0846,,AI,-1.0,Tech Talk,
+REG0847,missingatsymbol.com,MECH,2.0,Gaming,20/20/2026
+REG0848,jillian@gmail.com,AI,6.0,Tech Talk,
+REG0849,invalidmail,CSE,6.0,Gaming,
+,,AI,-1.0,Gaming,
+REG0851,invalidmail,CIVIL,,Workshop,2026-05-15
+REG0852,invalidmail,EEE,6.0,Workshop,invalid_date
+REG0853,student@random.org,BIO,2.0,Gaming,
+REG0854,,EEE,6.0,Tech Talk,
+REG0855,student@random.org,BIO,0.0,Gaming,invalid_date
+REG0856,invalidmail,CSE,6.0,Workshop,2026-05-15
+REG0857,missingatsymbol.com,,3.0,Tech Talk,20/20/2026
+REG0858,kimberly@gmail.com,IT,0.0,Dance,invalid_date
+REG0859,missingatsymbol.com,123,1.0,Code Sprint,invalid_date
+,missingatsymbol.com,CIVIL,4.0,,
+REG0861,student@random.org,CIVIL,6.0,Workshop,20/20/2026
+REG0862,,BIO,0.0,Tech Talk,2026-05-15
+REG0863,invalidmail,MECH,6.0,,2026-05-15
+REG0864,james@gmail.com,123,3.0,Gaming,invalid_date
+REG0865,,AI,2.0,Tech Talk,2026-05-15
+REG0866,invalidmail,MECH,1.0,Gaming,20/20/2026
+REG0867,missingatsymbol.com,AI,1.0,,invalid_date
+REG0868,,EEE,2.0,Dance,invalid_date
+REG0869,invalidmail,MECH,6.0,Code Sprint,2026-05-15
+,student@random.org,IT,0.0,Tech Talk,20/20/2026
+REG0871,brett@gmail.com,123,2.0,Hackathon,invalid_date
+REG0872,invalidmail,BIO,2.0,Code Sprint,
+REG0873,christopher@gmail.com,ECE,0.0,Hackathon,
+REG0874,rachel@gmail.com,CSE,5.0,Code Sprint,2026-05-15
+REG0875,missingatsymbol.com,BIO,2.0,Hackathon,
+REG0876,invalidmail,123,2.0,Code Sprint,
+REG0877,wesley@gmail.com,CSE,2.0,Paper Presentation,20/20/2026
+REG0878,,ECE,4.0,Gaming,
+REG0879,student@random.org,MECH,,Workshop,20/20/2026
+,,CIVIL,3.0,Gaming,invalid_date
+REG0881,,CIVIL,2.0,Tech Talk,
+REG0882,james@gmail.com,123,5.0,Dance,invalid_date
+REG0883,chelsea@gmail.com,ECE,,Hackathon,
+REG0884,missingatsymbol.com,MECH,3.0,Workshop,
+REG0885,missingatsymbol.com,EEE,,Workshop,20/20/2026
+REG0886,,BIO,0.0,,2026-05-15
+REG0887,invalidmail,AI,2.0,Code Sprint,20/20/2026
+REG0888,jackson@gmail.com,BIO,0.0,Tech Talk,invalid_date
+REG0889,missingatsymbol.com,ECE,0.0,Tech Talk,2026-05-15
+,student@random.org,IT,0.0,Gaming,20/20/2026
+REG0891,,BIO,5.0,Paper Presentation,
+REG0892,cynthia@gmail.com,CSE,,AI Meet,invalid_date
+REG0893,student@random.org,123,6.0,Code Sprint,invalid_date
+REG0894,,CIVIL,4.0,Dance,
+REG0895,brittany@gmail.com,AI,,Workshop,20/20/2026
+REG0896,amy@gmail.com,BIO,6.0,,
+REG0897,missingatsymbol.com,IT,,Tech Talk,
+REG0898,teresa@gmail.com,,0.0,Workshop,20/20/2026
+REG0899,student@random.org,CIVIL,6.0,,2026-05-15
+,student@random.org,ECE,2.0,,2026-05-15
+REG0901,missingatsymbol.com,,3.0,Paper Presentation,20/20/2026
+REG0902,angela@gmail.com,CIVIL,2.0,Gaming,invalid_date
+REG0903,student@random.org,IT,6.0,Dance,
+REG0904,ashley@gmail.com,ECE,,Gaming,2026-05-15
+REG0905,catherine@gmail.com,,3.0,Tech Talk,20/20/2026
+REG0906,invalidmail,AI,,AI Meet,invalid_date
+REG0907,missingatsymbol.com,EEE,-1.0,Paper Presentation,invalid_date
+REG0908,chris@gmail.com,ECE,3.0,AI Meet,
+REG0909,invalidmail,MECH,,Tech Talk,invalid_date
+,invalidmail,MECH,3.0,,
+REG0911,kelly@gmail.com,CSE,2.0,Code Sprint,invalid_date
+REG0912,invalidmail,EEE,2.0,Hackathon,invalid_date
+REG0913,missingatsymbol.com,IT,1.0,Gaming,20/20/2026
+REG0914,missingatsymbol.com,,,Code Sprint,
+REG0915,student@random.org,EEE,2.0,,20/20/2026
+REG0916,invalidmail,CSE,4.0,AI Meet,2026-05-15
+REG0917,missingatsymbol.com,CIVIL,6.0,Dance,20/20/2026
+REG0918,,CSE,4.0,Paper Presentation,2026-05-15
+REG0919,invalidmail,123,0.0,Code Sprint,2026-05-15
+,invalidmail,ECE,-1.0,Dance,20/20/2026
+REG0921,missingatsymbol.com,IT,1.0,,invalid_date
+REG0922,invalidmail,MECH,3.0,Code Sprint,20/20/2026
+REG0923,missingatsymbol.com,123,,AI Meet,20/20/2026
+REG0924,billy@gmail.com,123,1.0,Dance,
+REG0925,missingatsymbol.com,EEE,5.0,Workshop,
+REG0926,david@gmail.com,CSE,-1.0,,
+REG0927,,EEE,5.0,Gaming,
+REG0928,,CSE,5.0,Dance,2026-05-15
+REG0929,missingatsymbol.com,ECE,5.0,Dance,2026-05-15
+,invalidmail,MECH,-1.0,Hackathon,20/20/2026
+REG0931,,CIVIL,6.0,Dance,
+REG0932,garrett@gmail.com,IT,3.0,Gaming,2026-05-15
+REG0933,invalidmail,IT,5.0,Workshop,
+REG0934,missingatsymbol.com,ECE,5.0,Dance,2026-05-15
+REG0935,brendan@gmail.com,MECH,0.0,Paper Presentation,
+REG0936,invalidmail,ECE,2.0,Paper Presentation,2026-05-15
+REG0937,invalidmail,BIO,2.0,Dance,invalid_date
+REG0938,student@random.org,MECH,1.0,Code Sprint,
+REG0939,invalidmail,CIVIL,2.0,Paper Presentation,invalid_date
+,emily@gmail.com,EEE,1.0,Dance,20/20/2026
+REG0941,student@random.org,EEE,3.0,Hackathon,2026-05-15
+REG0942,,IT,3.0,Dance,20/20/2026
+REG0943,invalidmail,CSE,6.0,Paper Presentation,2026-05-15
+REG0944,,CSE,,Paper Presentation,
+REG0945,invalidmail,ECE,6.0,Gaming,invalid_date
+REG0946,,CIVIL,1.0,Code Sprint,2026-05-15
+REG0947,amber@gmail.com,EEE,4.0,Code Sprint,
+REG0948,patricia@gmail.com,ECE,1.0,Hackathon,
+REG0949,invalidmail,IT,1.0,,20/20/2026
+,,IT,4.0,Code Sprint,20/20/2026
+REG0951,,AI,0.0,Tech Talk,2026-05-15
+REG0952,kevin@gmail.com,IT,3.0,Paper Presentation,
+REG0953,invalidmail,CIVIL,6.0,Gaming,
+REG0954,,MECH,2.0,Hackathon,invalid_date
+REG0955,student@random.org,ECE,0.0,Dance,
+REG0956,,CIVIL,1.0,Hackathon,
+REG0957,student@random.org,,4.0,Hackathon,
+REG0958,missingatsymbol.com,AI,,,2026-05-15
+REG0959,missingatsymbol.com,,0.0,AI Meet,20/20/2026
+,student@random.org,IT,2.0,Code Sprint,invalid_date
+REG0961,john@gmail.com,IT,3.0,Tech Talk,20/20/2026
+REG0962,katrina@gmail.com,AI,-1.0,Code Sprint,invalid_date
+REG0963,diane@gmail.com,BIO,2.0,Gaming,invalid_date
+REG0964,student@random.org,CIVIL,1.0,Code Sprint,invalid_date
+REG0965,invalidmail,CSE,1.0,Paper Presentation,invalid_date
+REG0966,sara@gmail.com,CIVIL,,Dance,
+REG0967,melissa@gmail.com,ECE,-1.0,Hackathon,2026-05-15
+REG0968,ryan@gmail.com,BIO,2.0,,invalid_date
+REG0969,student@random.org,BIO,1.0,Workshop,invalid_date
+,student@random.org,CSE,3.0,Code Sprint,2026-05-15
+REG0971,mary@gmail.com,IT,6.0,Code Sprint,20/20/2026
+REG0972,missingatsymbol.com,CSE,,Code Sprint,20/20/2026
+REG0973,invalidmail,CSE,6.0,Paper Presentation,
+REG0974,student@random.org,AI,3.0,Dance,
+REG0975,student@random.org,CSE,2.0,Gaming,20/20/2026
+REG0976,invalidmail,BIO,-1.0,Tech Talk,20/20/2026
+REG0977,student@random.org,EEE,0.0,Paper Presentation,invalid_date
+REG0978,,123,4.0,Paper Presentation,
+REG0979,rhonda@gmail.com,123,4.0,Code Sprint,invalid_date
+,student@random.org,BIO,6.0,Workshop,20/20/2026
+REG0981,missingatsymbol.com,IT,2.0,AI Meet,20/20/2026
+REG0982,invalidmail,BIO,5.0,Hackathon,
+REG0983,student@random.org,123,6.0,Tech Talk,
+REG0984,,123,3.0,Hackathon,
+REG0985,missingatsymbol.com,IT,3.0,Dance,
+REG0986,student@random.org,AI,3.0,Paper Presentation,20/20/2026
+REG0987,,123,4.0,Code Sprint,20/20/2026
+REG0988,student@random.org,,2.0,Dance,
+REG0989,,EEE,-1.0,Tech Talk,invalid_date
+,missingatsymbol.com,EEE,2.0,Workshop,
+REG0991,missingatsymbol.com,CSE,-1.0,Tech Talk,
+REG0992,missingatsymbol.com,CIVIL,,AI Meet,
+REG0993,student@random.org,123,0.0,,2026-05-15
+REG0994,student@random.org,IT,2.0,AI Meet,invalid_date
+REG0995,,MECH,6.0,,
+REG0996,student@random.org,,5.0,Code Sprint,2026-05-15
+REG0997,student@random.org,AI,0.0,,20/20/2026
+REG0998,invalidmail,CSE,5.0,Workshop,2026-05-15
+REG0999,student@random.org,123,2.0,,2026-05-15
+,christopher@gmail.com,CIVIL,4.0,Workshop,20/20/2026
+REG0034,april.durham@gmail.com,EEE,1.0,Hackathon,2026-05-08
+REG0848,jillian@gmail.com,AI,6.0,Tech Talk,
+REG0445,kristy.galloway@yahoo.com,IT,2.0,Code Sprint,2026-05-03
+REG0209,angela.paul@yahoo.com,IT,1.0,Tech Talk,2026-05-19
+REG0383,ashley.martinez@gmail.com,EEE,4.0,Paper Presentation,2026-05-05
+REG0811,invalidmail,CIVIL,4.0,,
+REG0781,missingatsymbol.com,,0.0,Gaming,invalid_date
+REG0685,jennifer@gmail.com,IT,1.0,Workshop,
+REG0074,wendy.mann@gmail.com,MECH,3.0,Code Sprint,2026-05-19
+REG0961,john@gmail.com,IT,3.0,Tech Talk,20/20/2026
+REG0223,margaret.king@yahoo.com,ECE,4.0,Paper Presentation,2026-05-21
+REG0979,rhonda@gmail.com,123,4.0,Code Sprint,invalid_date
+REG0973,invalidmail,CSE,6.0,Paper Presentation,
+REG0213,kevin.shepherd@college.edu,IT,1.0,Workshop,2026-05-04
+REG0151,kevin.hays@college.edu,MECH,3.0,Code Sprint,2026-05-20
+REG0928,,CSE,5.0,Dance,2026-05-15
+REG0888,jackson@gmail.com,BIO,0.0,Tech Talk,invalid_date
+REG0936,invalidmail,ECE,2.0,Paper Presentation,2026-05-15
+REG0122,cindy.rodriguez@gmail.com,MECH,3.0,Tech Talk,2026-05-16
+REG0534,brittney.english@gmail.com,IT,2.0,Paper Presentation,2026-05-11
+REG0631,missingatsymbol.com,EEE,5.0,Gaming,20/20/2026
+REG0322,maria.mcclain@gmail.com,IT,4.0,Hackathon,2026-05-14
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026
+REG0743,,CIVIL,,Workshop,invalid_date
+REG0609,invalidmail,CSE,2.0,Tech Talk,
+REG0310,thomas.brooks@gmail.com,ECE,2.0,Workshop,2026-05-18
+REG0962,katrina@gmail.com,AI,-1.0,Code Sprint,invalid_date
+REG0042,alyssa.huerta@gmail.com,CSE,4.0,Hackathon,2026-05-16
+REG0025,william.gregory@college.edu,MECH,4.0,Tech Talk,2026-05-14
+REG0318,jennifer.barron@gmail.com,ECE,2.0,Code Sprint,2026-05-21
+REG0659,missingatsymbol.com,CIVIL,0.0,Paper Presentation,
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026
+,student@random.org,BIO,6.0,Workshop,20/20/2026
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026
+REG0657,,BIO,2.0,Paper Presentation,2026-05-15
+REG0459,ryan.edwards@yahoo.com,CSE,3.0,Hackathon,2026-05-12
+,student@random.org,BIO,6.0,Workshop,20/20/2026
+REG0729,student@random.org,BIO,4.0,Dance,2026-05-15
+REG0056,andrew.williams@college.edu,EEE,3.0,Tech Talk,2026-05-04
+REG0427,stephanie.johnson@yahoo.com,MECH,4.0,Paper Presentation,2026-05-18
+,missingatsymbol.com,CIVIL,-1.0,Paper Presentation,20/20/2026
+REG0712,invalidmail,MECH,6.0,,20/20/2026
+REG0881,,CIVIL,2.0,Tech Talk,
+,invalidmail,MECH,3.0,,
+REG0909,invalidmail,MECH,,Tech Talk,invalid_date
+REG0995,,MECH,6.0,,
+REG0382,joshua.cruz@yahoo.com,CSE,3.0,Hackathon,2026-05-02
+REG0252,christina.trevino@yahoo.com,IT,1.0,Workshop,2026-05-14
+REG0791,jeffrey@gmail.com,ECE,6.0,,
+REG0431,suzanne.vargas@college.edu,ECE,1.0,Hackathon,2026-05-13

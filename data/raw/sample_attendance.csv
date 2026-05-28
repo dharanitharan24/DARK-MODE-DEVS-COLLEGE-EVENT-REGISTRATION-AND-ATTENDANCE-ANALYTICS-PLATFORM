@@ -1,0 +1,19 @@
+email_id,event_name,checkin_time,attendance_status
+alice.smith@gmail.com,Hackathon,2024-03-01 09:15:00,Present
+bob.jones@college.edu,Workshop,2024-03-02 10:30:00,Present
+carol.white@yahoo.com,Paper Presentation,2024-03-03 11:00:00,Absent
+david.brown@gmail.com,Hackathon,2024-03-01 09:20:00,yes
+eve.martin@college.edu,Tech Talk,2024-03-05 14:00:00,present
+frank.lee@gmail.com,Code Sprint,2024-03-06 09:45:00,Present
+grace.hall@yahoo.com,Workshop,2024-03-02 10:15:00,Absent
+harry.clark@college.edu,Hackathon,2024-03-01 09:10:00,Present
+irene.lewis@gmail.com,Tech Talk,2024-03-05 14:10:00,no
+james.walker@yahoo.com,Paper Presentation,2024-03-03 11:05:00,Present
+kate.young@gmail.com,Code Sprint,2024-03-06 09:30:00,Present
+liam.scott@college.edu,Hackathon,2024-03-01 09:25:00,Present
+mia.king@gmail.com,Workshop,2024-03-02 10:45:00,Present
+noah.green@yahoo.com,Tech Talk,2024-03-05 14:20:00,Absent
+olivia.baker@college.edu,Code Sprint,2024-03-06 10:00:00,Present
+stranger@gmail.com,Hackathon,2024-03-01 09:30:00,Present
+alice.smith@gmail.com,Hackathon,2024-03-01 09:15:00,Present
+,Workshop,,InvalidStatus

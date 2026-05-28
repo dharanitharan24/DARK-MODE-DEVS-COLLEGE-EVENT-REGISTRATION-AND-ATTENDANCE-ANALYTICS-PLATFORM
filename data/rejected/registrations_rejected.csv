@@ -1,0 +1,445 @@
+registration_id,email_id,department,year,event_name,registration_date,rejection_reason
+REG0602,invalidmail,123,5.0,Tech Talk,,"Invalid email format: invalidmail; Invalid department: 123; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0603,student@random.org,MECH,4.0,Gaming,,Unknown event name: Gaming; Date is null or empty
+REG0604,,MECH,5.0,Tech Talk,invalid_date,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0605,,BIO,,Gaming,,Email is null or empty; Invalid department: BIO; Year is null; Unknown event name: Gaming; Date is null or empty
+REG0606,james@gmail.com,CIVIL,1.0,Hackathon,2026-05-15,Invalid department: CIVIL
+REG0607,invalidmail,MECH,-1.0,AI Meet,2026-05-15,"Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet"
+REG0608,brandon@gmail.com,123,5.0,,20/20/2026,"Invalid department: 123; Year 5 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+REG0609,invalidmail,CSE,2.0,Tech Talk,,Invalid email format: invalidmail; Date is null or empty
+,missingatsymbol.com,IT,0.0,Code Sprint,2026-05-15,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0611,susan@gmail.com,BIO,5.0,Paper Presentation,2026-05-15,"Invalid department: BIO; Year 5 not in allowed years [1, 2, 3, 4]"
+REG0612,,AI,2.0,Gaming,,Email is null or empty; Invalid department: AI; Unknown event name: Gaming; Date is null or empty
+REG0613,missingatsymbol.com,CSE,,Code Sprint,invalid_date,Invalid email format: missingatsymbol.com; Year is null; Unrecognised date format: invalid_date
+REG0614,missingatsymbol.com,ECE,0.0,Gaming,2026-05-15,"Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+REG0615,missingatsymbol.com,BIO,1.0,Dance,,Invalid email format: missingatsymbol.com; Invalid department: BIO; Unknown event name: Dance; Date is null or empty
+REG0616,missingatsymbol.com,IT,6.0,,,"Invalid email format: missingatsymbol.com; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0617,invalidmail,CIVIL,5.0,AI Meet,invalid_date,"Invalid email format: invalidmail; Invalid department: CIVIL; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: invalid_date"
+REG0618,,CSE,5.0,Tech Talk,,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0619,student@random.org,ECE,6.0,Gaming,2026-05-15,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+,maria@gmail.com,EEE,3.0,,,Registration ID is null or empty; Event name is null or empty; Date is null or empty
+REG0621,lauren@gmail.com,AI,-1.0,Gaming,2026-05-15,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+REG0622,,CIVIL,-1.0,,,"Email is null or empty; Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0623,missingatsymbol.com,CIVIL,3.0,AI Meet,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0624,missingatsymbol.com,ECE,5.0,Paper Presentation,,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0625,,CSE,6.0,Tech Talk,,"Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0626,missingatsymbol.com,IT,5.0,AI Meet,,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Date is null or empty"
+REG0627,invalidmail,AI,2.0,,20/20/2026,Invalid email format: invalidmail; Invalid department: AI; Event name is null or empty; Unrecognised date format: 20/20/2026
+REG0628,,AI,3.0,AI Meet,2026-05-15,Email is null or empty; Invalid department: AI; Unknown event name: AI Meet
+REG0629,student@random.org,MECH,3.0,AI Meet,2026-05-15,Unknown event name: AI Meet
+,invalidmail,BIO,-1.0,Gaming,invalid_date,"Registration ID is null or empty; Invalid email format: invalidmail; Invalid department: BIO; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0631,missingatsymbol.com,EEE,5.0,Gaming,20/20/2026,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: 20/20/2026"
+REG0632,student@random.org,CIVIL,6.0,Hackathon,2026-05-15,"Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0633,student@random.org,,3.0,AI Meet,20/20/2026,Department is null or empty; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0634,,AI,,Gaming,invalid_date,Email is null or empty; Invalid department: AI; Year is null; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0635,melissa@gmail.com,AI,-1.0,Workshop,20/20/2026,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0636,student@random.org,MECH,2.0,Hackathon,20/20/2026,Unrecognised date format: 20/20/2026
+REG0637,yvonne@gmail.com,ECE,1.0,Code Sprint,invalid_date,Unrecognised date format: invalid_date
+REG0638,natalie@gmail.com,AI,4.0,AI Meet,2026-05-15,Invalid department: AI; Unknown event name: AI Meet
+REG0639,michelle@gmail.com,CSE,0.0,Code Sprint,invalid_date,"Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+,missingatsymbol.com,IT,3.0,Gaming,invalid_date,Registration ID is null or empty; Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0641,missingatsymbol.com,,4.0,Dance,invalid_date,Invalid email format: missingatsymbol.com; Department is null or empty; Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0642,invalidmail,CSE,4.0,Paper Presentation,,Invalid email format: invalidmail; Date is null or empty
+REG0643,michael@gmail.com,123,1.0,AI Meet,invalid_date,Invalid department: 123; Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0644,student@random.org,IT,,Hackathon,20/20/2026,Year is null; Unrecognised date format: 20/20/2026
+REG0645,bryan@gmail.com,MECH,-1.0,Hackathon,2026-05-15,"Year -1 not in allowed years [1, 2, 3, 4]"
+REG0646,abigail@gmail.com,EEE,1.0,Dance,invalid_date,Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0647,invalidmail,EEE,4.0,Paper Presentation,invalid_date,Invalid email format: invalidmail; Unrecognised date format: invalid_date
+REG0648,christopher@gmail.com,AI,-1.0,Workshop,20/20/2026,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0649,,IT,1.0,AI Meet,2026-05-15,Email is null or empty; Unknown event name: AI Meet
+,missingatsymbol.com,CIVIL,6.0,Tech Talk,20/20/2026,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0651,erica@gmail.com,MECH,2.0,Paper Presentation,,Date is null or empty
+REG0652,missingatsymbol.com,,6.0,Paper Presentation,invalid_date,"Invalid email format: missingatsymbol.com; Department is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0653,missingatsymbol.com,123,,Workshop,,Invalid email format: missingatsymbol.com; Invalid department: 123; Year is null; Date is null or empty
+REG0655,student@random.org,IT,-1.0,Workshop,invalid_date,"Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0656,missingatsymbol.com,AI,0.0,Workshop,,"Invalid email format: missingatsymbol.com; Invalid department: AI; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0657,,BIO,2.0,Paper Presentation,2026-05-15,Email is null or empty; Invalid department: BIO
+REG0658,,MECH,2.0,Paper Presentation,invalid_date,Email is null or empty; Unrecognised date format: invalid_date
+REG0659,missingatsymbol.com,CIVIL,0.0,Paper Presentation,,"Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+,,ECE,6.0,Dance,2026-05-15,"Registration ID is null or empty; Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+REG0661,brittany@gmail.com,IT,3.0,Tech Talk,20/20/2026,Unrecognised date format: 20/20/2026
+REG0662,student@random.org,MECH,4.0,Code Sprint,,Date is null or empty
+REG0663,student@random.org,ECE,2.0,Paper Presentation,20/20/2026,Unrecognised date format: 20/20/2026
+REG0664,missingatsymbol.com,123,3.0,Hackathon,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: 123; Unrecognised date format: 20/20/2026
+REG0665,missingatsymbol.com,EEE,3.0,Workshop,invalid_date,Invalid email format: missingatsymbol.com; Unrecognised date format: invalid_date
+REG0666,student@random.org,CIVIL,0.0,Gaming,2026-05-15,"Invalid department: CIVIL; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+REG0667,darin@gmail.com,CSE,6.0,Gaming,invalid_date,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0668,daniel@gmail.com,CSE,5.0,,,"Year 5 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0669,missingatsymbol.com,ECE,,Tech Talk,invalid_date,Invalid email format: missingatsymbol.com; Year is null; Unrecognised date format: invalid_date
+,michael@gmail.com,CSE,2.0,Hackathon,2026-05-15,Registration ID is null or empty
+REG0671,missingatsymbol.com,CIVIL,0.0,Hackathon,invalid_date,"Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0672,linda@gmail.com,,-1.0,Workshop,20/20/2026,"Department is null or empty; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0673,,AI,4.0,,2026-05-15,Email is null or empty; Invalid department: AI; Event name is null or empty
+REG0674,missingatsymbol.com,MECH,5.0,,invalid_date,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: invalid_date"
+REG0675,thomas@gmail.com,AI,6.0,Hackathon,invalid_date,"Invalid department: AI; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0676,jason@gmail.com,BIO,1.0,Tech Talk,,Invalid department: BIO; Date is null or empty
+REG0677,alexis@gmail.com,IT,6.0,Code Sprint,,"Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0678,,,1.0,AI Meet,,Email is null or empty; Department is null or empty; Unknown event name: AI Meet; Date is null or empty
+REG0679,invalidmail,MECH,0.0,Workshop,,"Invalid email format: invalidmail; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+,joshua@gmail.com,EEE,-1.0,Dance,2026-05-15,"Registration ID is null or empty; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+REG0681,megan@gmail.com,EEE,0.0,Workshop,,"Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0682,missingatsymbol.com,MECH,6.0,Paper Presentation,2026-05-15,"Invalid email format: missingatsymbol.com; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0683,missingatsymbol.com,IT,3.0,Dance,invalid_date,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0684,student@random.org,,5.0,AI Meet,,"Department is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Date is null or empty"
+REG0685,jennifer@gmail.com,IT,1.0,Workshop,,Date is null or empty
+REG0686,,MECH,5.0,Paper Presentation,invalid_date,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0687,emma@gmail.com,MECH,5.0,Gaming,20/20/2026,"Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: 20/20/2026"
+REG0688,student@random.org,BIO,4.0,Paper Presentation,invalid_date,Invalid department: BIO; Unrecognised date format: invalid_date
+REG0689,,IT,6.0,Hackathon,invalid_date,"Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+,,ECE,3.0,Code Sprint,2026-05-15,Registration ID is null or empty; Email is null or empty
+REG0691,michael@gmail.com,ECE,0.0,Workshop,2026-05-15,"Year 0 not in allowed years [1, 2, 3, 4]"
+REG0692,missingatsymbol.com,,1.0,Gaming,20/20/2026,Invalid email format: missingatsymbol.com; Department is null or empty; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0693,,BIO,6.0,Paper Presentation,,"Email is null or empty; Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0694,missingatsymbol.com,BIO,,Hackathon,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: BIO; Year is null; Unrecognised date format: 20/20/2026
+REG0695,,IT,5.0,Dance,20/20/2026,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+REG0696,student@random.org,MECH,2.0,,20/20/2026,Event name is null or empty; Unrecognised date format: 20/20/2026
+REG0697,missingatsymbol.com,AI,3.0,Gaming,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: AI; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0698,invalidmail,,0.0,Tech Talk,20/20/2026,"Invalid email format: invalidmail; Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0699,,BIO,6.0,Code Sprint,2026-05-15,"Email is null or empty; Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]"
+,,IT,3.0,AI Meet,,Registration ID is null or empty; Email is null or empty; Unknown event name: AI Meet; Date is null or empty
+REG0701,missingatsymbol.com,AI,,AI Meet,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: AI; Year is null; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0702,,CSE,4.0,AI Meet,invalid_date,Email is null or empty; Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0703,student@random.org,,5.0,Hackathon,2026-05-15,"Department is null or empty; Year 5 not in allowed years [1, 2, 3, 4]"
+REG0704,benjamin@gmail.com,ECE,-1.0,,,"Year -1 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0705,missingatsymbol.com,CIVIL,3.0,Tech Talk,2026-05-15,Invalid email format: missingatsymbol.com; Invalid department: CIVIL
+REG0706,missingatsymbol.com,123,0.0,Code Sprint,2026-05-15,"Invalid email format: missingatsymbol.com; Invalid department: 123; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0707,invalidmail,ECE,4.0,Gaming,invalid_date,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0708,,CIVIL,-1.0,Paper Presentation,,"Email is null or empty; Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0709,missingatsymbol.com,ECE,-1.0,AI Meet,2026-05-15,"Invalid email format: missingatsymbol.com; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet"
+,student@random.org,AI,6.0,Gaming,invalid_date,"Registration ID is null or empty; Invalid department: AI; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0711,missingatsymbol.com,CIVIL,1.0,Paper Presentation,2026-05-15,Invalid email format: missingatsymbol.com; Invalid department: CIVIL
+REG0712,invalidmail,MECH,6.0,,20/20/2026,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+REG0713,missingatsymbol.com,,5.0,Tech Talk,20/20/2026,"Invalid email format: missingatsymbol.com; Department is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0714,,IT,,Dance,,Email is null or empty; Year is null; Unknown event name: Dance; Date is null or empty
+REG0715,student@random.org,123,3.0,Workshop,,Invalid department: 123; Date is null or empty
+REG0716,student@random.org,AI,-1.0,Tech Talk,2026-05-15,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]"
+REG0717,missingatsymbol.com,ECE,3.0,Hackathon,2026-05-15,Invalid email format: missingatsymbol.com
+REG0718,jordan@gmail.com,IT,6.0,AI Meet,invalid_date,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: invalid_date"
+REG0719,amber@gmail.com,,4.0,Gaming,2026-05-15,Department is null or empty; Unknown event name: Gaming
+,missingatsymbol.com,CSE,5.0,Hackathon,invalid_date,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0721,gregory@gmail.com,EEE,5.0,Tech Talk,,"Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0722,invalidmail,AI,4.0,Code Sprint,2026-05-15,Invalid email format: invalidmail; Invalid department: AI
+REG0723,mary@gmail.com,CIVIL,1.0,Paper Presentation,,Invalid department: CIVIL; Date is null or empty
+REG0724,student@random.org,MECH,0.0,Workshop,2026-05-15,"Year 0 not in allowed years [1, 2, 3, 4]"
+REG0725,missingatsymbol.com,BIO,-1.0,Tech Talk,invalid_date,"Invalid email format: missingatsymbol.com; Invalid department: BIO; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0726,student@random.org,BIO,-1.0,Dance,invalid_date,"Invalid department: BIO; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: invalid_date"
+REG0727,invalidmail,MECH,0.0,Code Sprint,,"Invalid email format: invalidmail; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0729,student@random.org,BIO,4.0,Dance,2026-05-15,Invalid department: BIO; Unknown event name: Dance
+,,MECH,,Workshop,invalid_date,Registration ID is null or empty; Email is null or empty; Year is null; Unrecognised date format: invalid_date
+REG0731,,AI,-1.0,Paper Presentation,invalid_date,"Email is null or empty; Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0732,missingatsymbol.com,CSE,6.0,Paper Presentation,,"Invalid email format: missingatsymbol.com; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0734,leslie@gmail.com,EEE,6.0,Code Sprint,2026-05-15,"Year 6 not in allowed years [1, 2, 3, 4]"
+REG0735,invalidmail,MECH,6.0,AI Meet,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet"
+REG0736,invalidmail,ECE,4.0,Gaming,20/20/2026,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0737,,EEE,5.0,Code Sprint,,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0738,student@random.org,AI,3.0,Workshop,20/20/2026,Invalid department: AI; Unrecognised date format: 20/20/2026
+REG0739,missingatsymbol.com,,-1.0,,20/20/2026,"Invalid email format: missingatsymbol.com; Department is null or empty; Year -1 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+,missingatsymbol.com,CIVIL,-1.0,Paper Presentation,20/20/2026,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0741,student@random.org,AI,5.0,Tech Talk,2026-05-15,"Invalid department: AI; Year 5 not in allowed years [1, 2, 3, 4]"
+REG0742,robert@gmail.com,CSE,-1.0,Workshop,,"Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0743,,CIVIL,,Workshop,invalid_date,Email is null or empty; Invalid department: CIVIL; Year is null; Unrecognised date format: invalid_date
+REG0744,matthew@gmail.com,,4.0,Dance,,Department is null or empty; Unknown event name: Dance; Date is null or empty
+REG0745,katie@gmail.com,EEE,0.0,Paper Presentation,,"Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0746,invalidmail,,6.0,Paper Presentation,2026-05-15,"Invalid email format: invalidmail; Department is null or empty; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0747,student@random.org,IT,0.0,AI Meet,20/20/2026,"Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026"
+REG0748,student@random.org,CSE,,Paper Presentation,,Year is null; Date is null or empty
+REG0749,,123,-1.0,Hackathon,,"Email is null or empty; Invalid department: 123; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+,student@random.org,BIO,1.0,Hackathon,invalid_date,Registration ID is null or empty; Invalid department: BIO; Unrecognised date format: invalid_date
+REG0751,,CIVIL,3.0,,2026-05-15,Email is null or empty; Invalid department: CIVIL; Event name is null or empty
+REG0752,missingatsymbol.com,CIVIL,-1.0,AI Meet,20/20/2026,"Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026"
+REG0753,julie@gmail.com,123,2.0,AI Meet,,Invalid department: 123; Unknown event name: AI Meet; Date is null or empty
+REG0754,,IT,,Dance,,Email is null or empty; Year is null; Unknown event name: Dance; Date is null or empty
+REG0755,missingatsymbol.com,BIO,0.0,Dance,20/20/2026,"Invalid email format: missingatsymbol.com; Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+REG0756,dwayne@gmail.com,CIVIL,2.0,Tech Talk,,Invalid department: CIVIL; Date is null or empty
+REG0757,anthony@gmail.com,IT,5.0,Hackathon,20/20/2026,"Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026,"Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0759,michael@gmail.com,123,-1.0,Gaming,2026-05-15,"Invalid department: 123; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+,missingatsymbol.com,123,6.0,AI Meet,,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Invalid department: 123; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Date is null or empty"
+REG0761,invalidmail,CIVIL,5.0,Code Sprint,,"Invalid email format: invalidmail; Invalid department: CIVIL; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0762,missingatsymbol.com,EEE,0.0,AI Meet,invalid_date,"Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: invalid_date"
+REG0763,student@random.org,AI,-1.0,AI Meet,20/20/2026,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026"
+REG0765,,CIVIL,0.0,Dance,20/20/2026,"Email is null or empty; Invalid department: CIVIL; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+REG0766,missingatsymbol.com,MECH,2.0,Hackathon,2026-05-15,Invalid email format: missingatsymbol.com
+REG0767,student@random.org,EEE,4.0,Paper Presentation,20/20/2026,Unrecognised date format: 20/20/2026
+REG0768,missingatsymbol.com,ECE,4.0,Workshop,2026-05-15,Invalid email format: missingatsymbol.com
+REG0769,student@random.org,CIVIL,-1.0,Dance,20/20/2026,"Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+,student@random.org,CIVIL,3.0,Dance,,Registration ID is null or empty; Invalid department: CIVIL; Unknown event name: Dance; Date is null or empty
+REG0771,student@random.org,ECE,1.0,Tech Talk,,Date is null or empty
+REG0772,crystal@gmail.com,,4.0,AI Meet,20/20/2026,Department is null or empty; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0773,phillip@gmail.com,EEE,0.0,Code Sprint,2026-05-15,"Year 0 not in allowed years [1, 2, 3, 4]"
+REG0774,invalidmail,123,6.0,Paper Presentation,,"Invalid email format: invalidmail; Invalid department: 123; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0775,student@random.org,CIVIL,-1.0,Workshop,,"Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0776,invalidmail,CIVIL,1.0,Code Sprint,invalid_date,Invalid email format: invalidmail; Invalid department: CIVIL; Unrecognised date format: invalid_date
+REG0777,,IT,5.0,Paper Presentation,,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0778,matthew@gmail.com,CSE,6.0,AI Meet,,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Date is null or empty"
+REG0779,matthew@gmail.com,123,3.0,Code Sprint,,Invalid department: 123; Date is null or empty
+,invalidmail,EEE,3.0,Paper Presentation,2026-05-15,Registration ID is null or empty; Invalid email format: invalidmail
+REG0781,missingatsymbol.com,,0.0,Gaming,invalid_date,"Invalid email format: missingatsymbol.com; Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0782,missingatsymbol.com,,0.0,Dance,invalid_date,"Invalid email format: missingatsymbol.com; Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: invalid_date"
+REG0783,student@random.org,CSE,3.0,Dance,invalid_date,Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0784,christopher@gmail.com,123,5.0,,20/20/2026,"Invalid department: 123; Year 5 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+REG0785,student@random.org,MECH,4.0,Workshop,invalid_date,Unrecognised date format: invalid_date
+REG0786,invalidmail,BIO,5.0,AI Meet,20/20/2026,"Invalid email format: invalidmail; Invalid department: BIO; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026"
+REG0787,missingatsymbol.com,,4.0,Code Sprint,20/20/2026,Invalid email format: missingatsymbol.com; Department is null or empty; Unrecognised date format: 20/20/2026
+REG0788,student@random.org,IT,5.0,AI Meet,invalid_date,"Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: invalid_date"
+REG0789,alexa@gmail.com,123,3.0,Paper Presentation,20/20/2026,Invalid department: 123; Unrecognised date format: 20/20/2026
+,invalidmail,MECH,1.0,Paper Presentation,invalid_date,Registration ID is null or empty; Invalid email format: invalidmail; Unrecognised date format: invalid_date
+REG0791,jeffrey@gmail.com,ECE,6.0,,,"Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0792,invalidmail,CIVIL,2.0,Hackathon,2026-05-15,Invalid email format: invalidmail; Invalid department: CIVIL
+REG0793,student@random.org,CSE,6.0,Dance,,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Date is null or empty"
+REG0794,student@random.org,123,2.0,,invalid_date,Invalid department: 123; Event name is null or empty; Unrecognised date format: invalid_date
+REG0795,invalidmail,123,5.0,Tech Talk,,"Invalid email format: invalidmail; Invalid department: 123; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0796,,ECE,6.0,AI Meet,2026-05-15,"Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet"
+REG0797,invalidmail,CIVIL,2.0,AI Meet,2026-05-15,Invalid email format: invalidmail; Invalid department: CIVIL; Unknown event name: AI Meet
+REG0798,student@random.org,CSE,0.0,Hackathon,20/20/2026,"Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0799,,IT,,Tech Talk,2026-05-15,Email is null or empty; Year is null
+,missingatsymbol.com,CSE,0.0,Code Sprint,2026-05-15,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0801,missingatsymbol.com,ECE,-1.0,Gaming,invalid_date,"Invalid email format: missingatsymbol.com; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0802,,CSE,2.0,Code Sprint,invalid_date,Email is null or empty; Unrecognised date format: invalid_date
+REG0803,,EEE,5.0,Tech Talk,20/20/2026,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0804,,123,4.0,Workshop,20/20/2026,Email is null or empty; Invalid department: 123; Unrecognised date format: 20/20/2026
+REG0805,,EEE,5.0,Dance,invalid_date,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: invalid_date"
+REG0806,invalidmail,BIO,,Tech Talk,,Invalid email format: invalidmail; Invalid department: BIO; Year is null; Date is null or empty
+REG0807,invalidmail,MECH,3.0,Paper Presentation,,Invalid email format: invalidmail; Date is null or empty
+REG0808,juan@gmail.com,ECE,-1.0,Gaming,2026-05-15,"Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming"
+REG0809,missingatsymbol.com,AI,1.0,Gaming,invalid_date,Invalid email format: missingatsymbol.com; Invalid department: AI; Unknown event name: Gaming; Unrecognised date format: invalid_date
+,invalidmail,CIVIL,1.0,Hackathon,20/20/2026,Registration ID is null or empty; Invalid email format: invalidmail; Invalid department: CIVIL; Unrecognised date format: 20/20/2026
+REG0811,invalidmail,CIVIL,4.0,,,Invalid email format: invalidmail; Invalid department: CIVIL; Event name is null or empty; Date is null or empty
+REG0812,kristin@gmail.com,MECH,-1.0,Hackathon,2026-05-15,"Year -1 not in allowed years [1, 2, 3, 4]"
+REG0813,,CSE,0.0,Workshop,2026-05-15,"Email is null or empty; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0814,invalidmail,IT,6.0,Paper Presentation,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0815,missingatsymbol.com,AI,6.0,AI Meet,,"Invalid email format: missingatsymbol.com; Invalid department: AI; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Date is null or empty"
+REG0816,invalidmail,IT,2.0,Hackathon,invalid_date,Invalid email format: invalidmail; Unrecognised date format: invalid_date
+REG0817,missingatsymbol.com,EEE,0.0,Tech Talk,,"Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0818,,CSE,0.0,Dance,,"Email is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Date is null or empty"
+REG0819,invalidmail,,,,20/20/2026,Invalid email format: invalidmail; Department is null or empty; Year is null; Event name is null or empty; Unrecognised date format: 20/20/2026
+,invalidmail,BIO,3.0,Code Sprint,2026-05-15,Registration ID is null or empty; Invalid email format: invalidmail; Invalid department: BIO
+REG0821,missingatsymbol.com,EEE,-1.0,Code Sprint,,"Invalid email format: missingatsymbol.com; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0822,,EEE,3.0,Dance,,Email is null or empty; Unknown event name: Dance; Date is null or empty
+REG0823,shannon@gmail.com,CIVIL,-1.0,Workshop,invalid_date,"Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0824,student@random.org,EEE,6.0,Paper Presentation,invalid_date,"Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0825,invalidmail,CSE,3.0,Paper Presentation,20/20/2026,Invalid email format: invalidmail; Unrecognised date format: 20/20/2026
+REG0826,jason@gmail.com,BIO,3.0,Paper Presentation,,Invalid department: BIO; Date is null or empty
+REG0827,missingatsymbol.com,BIO,2.0,Code Sprint,2026-05-15,Invalid email format: missingatsymbol.com; Invalid department: BIO
+REG0828,invalidmail,,3.0,Workshop,invalid_date,Invalid email format: invalidmail; Department is null or empty; Unrecognised date format: invalid_date
+REG0829,nancy@gmail.com,BIO,3.0,Dance,2026-05-15,Invalid department: BIO; Unknown event name: Dance
+,missingatsymbol.com,,,Workshop,20/20/2026,Registration ID is null or empty; Invalid email format: missingatsymbol.com; Department is null or empty; Year is null; Unrecognised date format: 20/20/2026
+REG0831,katelyn@gmail.com,AI,5.0,Workshop,,"Invalid department: AI; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0832,,AI,3.0,Tech Talk,2026-05-15,Email is null or empty; Invalid department: AI
+REG0833,,EEE,-1.0,Tech Talk,2026-05-15,"Email is null or empty; Year -1 not in allowed years [1, 2, 3, 4]"
+REG0834,invalidmail,EEE,0.0,AI Meet,2026-05-15,"Invalid email format: invalidmail; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet"
+REG0835,tammy@gmail.com,BIO,2.0,Workshop,invalid_date,Invalid department: BIO; Unrecognised date format: invalid_date
+REG0836,invalidmail,BIO,,AI Meet,invalid_date,Invalid email format: invalidmail; Invalid department: BIO; Year is null; Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0837,invalidmail,BIO,,Paper Presentation,invalid_date,Invalid email format: invalidmail; Invalid department: BIO; Year is null; Unrecognised date format: invalid_date
+REG0838,student@random.org,CSE,-1.0,Tech Talk,invalid_date,"Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0839,manuel@gmail.com,IT,4.0,Workshop,,Date is null or empty
+,student@random.org,BIO,4.0,Gaming,2026-05-15,Registration ID is null or empty; Invalid department: BIO; Unknown event name: Gaming
+REG0841,kenneth@gmail.com,123,2.0,Workshop,invalid_date,Invalid department: 123; Unrecognised date format: invalid_date
+REG0842,missingatsymbol.com,IT,4.0,Paper Presentation,invalid_date,Invalid email format: missingatsymbol.com; Unrecognised date format: invalid_date
+REG0843,,123,1.0,Paper Presentation,20/20/2026,Email is null or empty; Invalid department: 123; Unrecognised date format: 20/20/2026
+REG0844,student@random.org,BIO,,Dance,20/20/2026,Invalid department: BIO; Year is null; Unknown event name: Dance; Unrecognised date format: 20/20/2026
+REG0845,,AI,1.0,Dance,,Email is null or empty; Invalid department: AI; Unknown event name: Dance; Date is null or empty
+REG0846,,AI,-1.0,Tech Talk,,"Email is null or empty; Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0847,missingatsymbol.com,MECH,2.0,Gaming,20/20/2026,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0848,jillian@gmail.com,AI,6.0,Tech Talk,,"Invalid department: AI; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0849,invalidmail,CSE,6.0,Gaming,,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Date is null or empty"
+,,AI,-1.0,Gaming,,"Registration ID is null or empty; Email is null or empty; Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Date is null or empty"
+REG0851,invalidmail,CIVIL,,Workshop,2026-05-15,Invalid email format: invalidmail; Invalid department: CIVIL; Year is null
+REG0852,invalidmail,EEE,6.0,Workshop,invalid_date,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0853,student@random.org,BIO,2.0,Gaming,,Invalid department: BIO; Unknown event name: Gaming; Date is null or empty
+REG0854,,EEE,6.0,Tech Talk,,"Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0855,student@random.org,BIO,0.0,Gaming,invalid_date,"Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0856,invalidmail,CSE,6.0,Workshop,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0857,missingatsymbol.com,,3.0,Tech Talk,20/20/2026,Invalid email format: missingatsymbol.com; Department is null or empty; Unrecognised date format: 20/20/2026
+REG0858,kimberly@gmail.com,IT,0.0,Dance,invalid_date,"Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: invalid_date"
+REG0859,missingatsymbol.com,123,1.0,Code Sprint,invalid_date,Invalid email format: missingatsymbol.com; Invalid department: 123; Unrecognised date format: invalid_date
+,missingatsymbol.com,CIVIL,4.0,,,Registration ID is null or empty; Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Event name is null or empty; Date is null or empty
+REG0861,student@random.org,CIVIL,6.0,Workshop,20/20/2026,"Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0862,,BIO,0.0,Tech Talk,2026-05-15,"Email is null or empty; Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0863,invalidmail,MECH,6.0,,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty"
+REG0864,james@gmail.com,123,3.0,Gaming,invalid_date,Invalid department: 123; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0865,,AI,2.0,Tech Talk,2026-05-15,Email is null or empty; Invalid department: AI
+REG0866,invalidmail,MECH,1.0,Gaming,20/20/2026,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0867,missingatsymbol.com,AI,1.0,,invalid_date,Invalid email format: missingatsymbol.com; Invalid department: AI; Event name is null or empty; Unrecognised date format: invalid_date
+REG0868,,EEE,2.0,Dance,invalid_date,Email is null or empty; Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0869,invalidmail,MECH,6.0,Code Sprint,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]"
+,student@random.org,IT,0.0,Tech Talk,20/20/2026,"Registration ID is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0871,brett@gmail.com,123,2.0,Hackathon,invalid_date,Invalid department: 123; Unrecognised date format: invalid_date
+REG0872,invalidmail,BIO,2.0,Code Sprint,,Invalid email format: invalidmail; Invalid department: BIO; Date is null or empty
+REG0873,christopher@gmail.com,ECE,0.0,Hackathon,,"Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0874,rachel@gmail.com,CSE,5.0,Code Sprint,2026-05-15,"Year 5 not in allowed years [1, 2, 3, 4]"
+REG0875,missingatsymbol.com,BIO,2.0,Hackathon,,Invalid email format: missingatsymbol.com; Invalid department: BIO; Date is null or empty
+REG0876,invalidmail,123,2.0,Code Sprint,,Invalid email format: invalidmail; Invalid department: 123; Date is null or empty
+REG0877,wesley@gmail.com,CSE,2.0,Paper Presentation,20/20/2026,Unrecognised date format: 20/20/2026
+REG0878,,ECE,4.0,Gaming,,Email is null or empty; Unknown event name: Gaming; Date is null or empty
+REG0879,student@random.org,MECH,,Workshop,20/20/2026,Year is null; Unrecognised date format: 20/20/2026
+,,CIVIL,3.0,Gaming,invalid_date,Registration ID is null or empty; Email is null or empty; Invalid department: CIVIL; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0881,,CIVIL,2.0,Tech Talk,,Email is null or empty; Invalid department: CIVIL; Date is null or empty
+REG0882,james@gmail.com,123,5.0,Dance,invalid_date,"Invalid department: 123; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: invalid_date"
+REG0883,chelsea@gmail.com,ECE,,Hackathon,,Year is null; Date is null or empty
+REG0884,missingatsymbol.com,MECH,3.0,Workshop,,Invalid email format: missingatsymbol.com; Date is null or empty
+REG0885,missingatsymbol.com,EEE,,Workshop,20/20/2026,Invalid email format: missingatsymbol.com; Year is null; Unrecognised date format: 20/20/2026
+REG0886,,BIO,0.0,,2026-05-15,"Email is null or empty; Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]; Event name is null or empty"
+REG0887,invalidmail,AI,2.0,Code Sprint,20/20/2026,Invalid email format: invalidmail; Invalid department: AI; Unrecognised date format: 20/20/2026
+REG0888,jackson@gmail.com,BIO,0.0,Tech Talk,invalid_date,"Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0889,missingatsymbol.com,ECE,0.0,Tech Talk,2026-05-15,"Invalid email format: missingatsymbol.com; Year 0 not in allowed years [1, 2, 3, 4]"
+,student@random.org,IT,0.0,Gaming,20/20/2026,"Registration ID is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: 20/20/2026"
+REG0891,,BIO,5.0,Paper Presentation,,"Email is null or empty; Invalid department: BIO; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0892,cynthia@gmail.com,CSE,,AI Meet,invalid_date,Year is null; Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0893,student@random.org,123,6.0,Code Sprint,invalid_date,"Invalid department: 123; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0894,,CIVIL,4.0,Dance,,Email is null or empty; Invalid department: CIVIL; Unknown event name: Dance; Date is null or empty
+REG0895,brittany@gmail.com,AI,,Workshop,20/20/2026,Invalid department: AI; Year is null; Unrecognised date format: 20/20/2026
+REG0896,amy@gmail.com,BIO,6.0,,,"Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0897,missingatsymbol.com,IT,,Tech Talk,,Invalid email format: missingatsymbol.com; Year is null; Date is null or empty
+REG0898,teresa@gmail.com,,0.0,Workshop,20/20/2026,"Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0899,student@random.org,CIVIL,6.0,,2026-05-15,"Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty"
+,student@random.org,ECE,2.0,,2026-05-15,Registration ID is null or empty; Event name is null or empty
+REG0901,missingatsymbol.com,,3.0,Paper Presentation,20/20/2026,Invalid email format: missingatsymbol.com; Department is null or empty; Unrecognised date format: 20/20/2026
+REG0902,angela@gmail.com,CIVIL,2.0,Gaming,invalid_date,Invalid department: CIVIL; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0903,student@random.org,IT,6.0,Dance,,"Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Date is null or empty"
+REG0904,ashley@gmail.com,ECE,,Gaming,2026-05-15,Year is null; Unknown event name: Gaming
+REG0905,catherine@gmail.com,,3.0,Tech Talk,20/20/2026,Department is null or empty; Unrecognised date format: 20/20/2026
+REG0906,invalidmail,AI,,AI Meet,invalid_date,Invalid email format: invalidmail; Invalid department: AI; Year is null; Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0907,missingatsymbol.com,EEE,-1.0,Paper Presentation,invalid_date,"Invalid email format: missingatsymbol.com; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0908,chris@gmail.com,ECE,3.0,AI Meet,,Unknown event name: AI Meet; Date is null or empty
+REG0909,invalidmail,MECH,,Tech Talk,invalid_date,Invalid email format: invalidmail; Year is null; Unrecognised date format: invalid_date
+,invalidmail,MECH,3.0,,,Registration ID is null or empty; Invalid email format: invalidmail; Event name is null or empty; Date is null or empty
+REG0911,kelly@gmail.com,CSE,2.0,Code Sprint,invalid_date,Unrecognised date format: invalid_date
+REG0912,invalidmail,EEE,2.0,Hackathon,invalid_date,Invalid email format: invalidmail; Unrecognised date format: invalid_date
+REG0913,missingatsymbol.com,IT,1.0,Gaming,20/20/2026,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0914,missingatsymbol.com,,,Code Sprint,,Invalid email format: missingatsymbol.com; Department is null or empty; Year is null; Date is null or empty
+REG0915,student@random.org,EEE,2.0,,20/20/2026,Event name is null or empty; Unrecognised date format: 20/20/2026
+REG0916,invalidmail,CSE,4.0,AI Meet,2026-05-15,Invalid email format: invalidmail; Unknown event name: AI Meet
+REG0917,missingatsymbol.com,CIVIL,6.0,Dance,20/20/2026,"Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+REG0918,,CSE,4.0,Paper Presentation,2026-05-15,Email is null or empty
+REG0919,invalidmail,123,0.0,Code Sprint,2026-05-15,"Invalid email format: invalidmail; Invalid department: 123; Year 0 not in allowed years [1, 2, 3, 4]"
+,invalidmail,ECE,-1.0,Dance,20/20/2026,"Registration ID is null or empty; Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Unrecognised date format: 20/20/2026"
+REG0921,missingatsymbol.com,IT,1.0,,invalid_date,Invalid email format: missingatsymbol.com; Event name is null or empty; Unrecognised date format: invalid_date
+REG0922,invalidmail,MECH,3.0,Code Sprint,20/20/2026,Invalid email format: invalidmail; Unrecognised date format: 20/20/2026
+REG0923,missingatsymbol.com,123,,AI Meet,20/20/2026,Invalid email format: missingatsymbol.com; Invalid department: 123; Year is null; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0924,billy@gmail.com,123,1.0,Dance,,Invalid department: 123; Unknown event name: Dance; Date is null or empty
+REG0925,missingatsymbol.com,EEE,5.0,Workshop,,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0926,david@gmail.com,CSE,-1.0,,,"Year -1 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0927,,EEE,5.0,Gaming,,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Date is null or empty"
+REG0928,,CSE,5.0,Dance,2026-05-15,"Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+REG0929,missingatsymbol.com,ECE,5.0,Dance,2026-05-15,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+,invalidmail,MECH,-1.0,Hackathon,20/20/2026,"Registration ID is null or empty; Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0931,,CIVIL,6.0,Dance,,"Email is null or empty; Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Date is null or empty"
+REG0932,garrett@gmail.com,IT,3.0,Gaming,2026-05-15,Unknown event name: Gaming
+REG0933,invalidmail,IT,5.0,Workshop,,"Invalid email format: invalidmail; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0934,missingatsymbol.com,ECE,5.0,Dance,2026-05-15,"Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+REG0935,brendan@gmail.com,MECH,0.0,Paper Presentation,,"Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0936,invalidmail,ECE,2.0,Paper Presentation,2026-05-15,Invalid email format: invalidmail
+REG0937,invalidmail,BIO,2.0,Dance,invalid_date,Invalid email format: invalidmail; Invalid department: BIO; Unknown event name: Dance; Unrecognised date format: invalid_date
+REG0938,student@random.org,MECH,1.0,Code Sprint,,Date is null or empty
+REG0939,invalidmail,CIVIL,2.0,Paper Presentation,invalid_date,Invalid email format: invalidmail; Invalid department: CIVIL; Unrecognised date format: invalid_date
+,emily@gmail.com,EEE,1.0,Dance,20/20/2026,Registration ID is null or empty; Unknown event name: Dance; Unrecognised date format: 20/20/2026
+REG0942,,IT,3.0,Dance,20/20/2026,Email is null or empty; Unknown event name: Dance; Unrecognised date format: 20/20/2026
+REG0943,invalidmail,CSE,6.0,Paper Presentation,2026-05-15,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]"
+REG0944,,CSE,,Paper Presentation,,Email is null or empty; Year is null; Date is null or empty
+REG0945,invalidmail,ECE,6.0,Gaming,invalid_date,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0946,,CIVIL,1.0,Code Sprint,2026-05-15,Email is null or empty; Invalid department: CIVIL
+REG0947,amber@gmail.com,EEE,4.0,Code Sprint,,Date is null or empty
+REG0948,patricia@gmail.com,ECE,1.0,Hackathon,,Date is null or empty
+REG0949,invalidmail,IT,1.0,,20/20/2026,Invalid email format: invalidmail; Event name is null or empty; Unrecognised date format: 20/20/2026
+,,IT,4.0,Code Sprint,20/20/2026,Registration ID is null or empty; Email is null or empty; Unrecognised date format: 20/20/2026
+REG0951,,AI,0.0,Tech Talk,2026-05-15,"Email is null or empty; Invalid department: AI; Year 0 not in allowed years [1, 2, 3, 4]"
+REG0952,kevin@gmail.com,IT,3.0,Paper Presentation,,Date is null or empty
+REG0953,invalidmail,CIVIL,6.0,Gaming,,"Invalid email format: invalidmail; Invalid department: CIVIL; Year 6 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Date is null or empty"
+REG0954,,MECH,2.0,Hackathon,invalid_date,Email is null or empty; Unrecognised date format: invalid_date
+REG0955,student@random.org,ECE,0.0,Dance,,"Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance; Date is null or empty"
+REG0956,,CIVIL,1.0,Hackathon,,Email is null or empty; Invalid department: CIVIL; Date is null or empty
+REG0957,student@random.org,,4.0,Hackathon,,Department is null or empty; Date is null or empty
+REG0958,missingatsymbol.com,AI,,,2026-05-15,Invalid email format: missingatsymbol.com; Invalid department: AI; Year is null; Event name is null or empty
+REG0959,missingatsymbol.com,,0.0,AI Meet,20/20/2026,"Invalid email format: missingatsymbol.com; Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026"
+,student@random.org,IT,2.0,Code Sprint,invalid_date,Registration ID is null or empty; Unrecognised date format: invalid_date
+REG0961,john@gmail.com,IT,3.0,Tech Talk,20/20/2026,Unrecognised date format: 20/20/2026
+REG0962,katrina@gmail.com,AI,-1.0,Code Sprint,invalid_date,"Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0963,diane@gmail.com,BIO,2.0,Gaming,invalid_date,Invalid department: BIO; Unknown event name: Gaming; Unrecognised date format: invalid_date
+REG0964,student@random.org,CIVIL,1.0,Code Sprint,invalid_date,Invalid department: CIVIL; Unrecognised date format: invalid_date
+REG0965,invalidmail,CSE,1.0,Paper Presentation,invalid_date,Invalid email format: invalidmail; Unrecognised date format: invalid_date
+REG0966,sara@gmail.com,CIVIL,,Dance,,Invalid department: CIVIL; Year is null; Unknown event name: Dance; Date is null or empty
+REG0967,melissa@gmail.com,ECE,-1.0,Hackathon,2026-05-15,"Year -1 not in allowed years [1, 2, 3, 4]"
+REG0968,ryan@gmail.com,BIO,2.0,,invalid_date,Invalid department: BIO; Event name is null or empty; Unrecognised date format: invalid_date
+REG0969,student@random.org,BIO,1.0,Workshop,invalid_date,Invalid department: BIO; Unrecognised date format: invalid_date
+,student@random.org,CSE,3.0,Code Sprint,2026-05-15,Registration ID is null or empty
+REG0971,mary@gmail.com,IT,6.0,Code Sprint,20/20/2026,"Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0972,missingatsymbol.com,CSE,,Code Sprint,20/20/2026,Invalid email format: missingatsymbol.com; Year is null; Unrecognised date format: 20/20/2026
+REG0973,invalidmail,CSE,6.0,Paper Presentation,,"Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0974,student@random.org,AI,3.0,Dance,,Invalid department: AI; Unknown event name: Dance; Date is null or empty
+REG0975,student@random.org,CSE,2.0,Gaming,20/20/2026,Unknown event name: Gaming; Unrecognised date format: 20/20/2026
+REG0976,invalidmail,BIO,-1.0,Tech Talk,20/20/2026,"Invalid email format: invalidmail; Invalid department: BIO; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0977,student@random.org,EEE,0.0,Paper Presentation,invalid_date,"Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0978,,123,4.0,Paper Presentation,,Email is null or empty; Invalid department: 123; Date is null or empty
+REG0979,rhonda@gmail.com,123,4.0,Code Sprint,invalid_date,Invalid department: 123; Unrecognised date format: invalid_date
+,student@random.org,BIO,6.0,Workshop,20/20/2026,"Registration ID is null or empty; Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0981,missingatsymbol.com,IT,2.0,AI Meet,20/20/2026,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised date format: 20/20/2026
+REG0982,invalidmail,BIO,5.0,Hackathon,,"Invalid email format: invalidmail; Invalid department: BIO; Year 5 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0983,student@random.org,123,6.0,Tech Talk,,"Invalid department: 123; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0984,,123,3.0,Hackathon,,Email is null or empty; Invalid department: 123; Date is null or empty
+REG0985,missingatsymbol.com,IT,3.0,Dance,,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Date is null or empty
+REG0986,student@random.org,AI,3.0,Paper Presentation,20/20/2026,Invalid department: AI; Unrecognised date format: 20/20/2026
+REG0987,,123,4.0,Code Sprint,20/20/2026,Email is null or empty; Invalid department: 123; Unrecognised date format: 20/20/2026
+REG0988,student@random.org,,2.0,Dance,,Department is null or empty; Unknown event name: Dance; Date is null or empty
+REG0989,,EEE,-1.0,Tech Talk,invalid_date,"Email is null or empty; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+,missingatsymbol.com,EEE,2.0,Workshop,,Registration ID is null or empty; Invalid email format: missingatsymbol.com; Date is null or empty
+REG0991,missingatsymbol.com,CSE,-1.0,Tech Talk,,"Invalid email format: missingatsymbol.com; Year -1 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0992,missingatsymbol.com,CIVIL,,AI Meet,,Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year is null; Unknown event name: AI Meet; Date is null or empty
+REG0993,student@random.org,123,0.0,,2026-05-15,"Invalid department: 123; Year 0 not in allowed years [1, 2, 3, 4]; Event name is null or empty"
+REG0994,student@random.org,IT,2.0,AI Meet,invalid_date,Unknown event name: AI Meet; Unrecognised date format: invalid_date
+REG0995,,MECH,6.0,,,"Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0996,student@random.org,,5.0,Code Sprint,2026-05-15,"Department is null or empty; Year 5 not in allowed years [1, 2, 3, 4]"
+REG0997,student@random.org,AI,0.0,,20/20/2026,"Invalid department: AI; Year 0 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+REG0998,invalidmail,CSE,5.0,Workshop,2026-05-15,"Invalid email format: invalidmail; Year 5 not in allowed years [1, 2, 3, 4]"
+REG0999,student@random.org,123,2.0,,2026-05-15,Invalid department: 123; Event name is null or empty
+,christopher@gmail.com,CIVIL,4.0,Workshop,20/20/2026,Registration ID is null or empty; Invalid department: CIVIL; Unrecognised date format: 20/20/2026
+REG0034,april.durham@gmail.com,EEE,1.0,Hackathon,2026-05-08,Duplicate registration_id: REG0034
+REG0848,jillian@gmail.com,AI,6.0,Tech Talk,,"Duplicate registration_id: REG0848; Invalid department: AI; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0445,kristy.galloway@yahoo.com,IT,2.0,Code Sprint,2026-05-03,Duplicate registration_id: REG0445
+REG0209,angela.paul@yahoo.com,IT,1.0,Tech Talk,2026-05-19,Duplicate registration_id: REG0209
+REG0383,ashley.martinez@gmail.com,EEE,4.0,Paper Presentation,2026-05-05,Duplicate registration_id: REG0383
+REG0811,invalidmail,CIVIL,4.0,,,Duplicate registration_id: REG0811; Invalid email format: invalidmail; Invalid department: CIVIL; Event name is null or empty; Date is null or empty
+REG0781,missingatsymbol.com,,0.0,Gaming,invalid_date,"Duplicate registration_id: REG0781; Invalid email format: missingatsymbol.com; Department is null or empty; Year 0 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: invalid_date"
+REG0685,jennifer@gmail.com,IT,1.0,Workshop,,Duplicate registration_id: REG0685; Date is null or empty
+REG0074,wendy.mann@gmail.com,MECH,3.0,Code Sprint,2026-05-19,Duplicate registration_id: REG0074
+REG0961,john@gmail.com,IT,3.0,Tech Talk,20/20/2026,Duplicate registration_id: REG0961; Unrecognised date format: 20/20/2026
+REG0223,margaret.king@yahoo.com,ECE,4.0,Paper Presentation,2026-05-21,Duplicate registration_id: REG0223
+REG0979,rhonda@gmail.com,123,4.0,Code Sprint,invalid_date,Duplicate registration_id: REG0979; Invalid department: 123; Unrecognised date format: invalid_date
+REG0973,invalidmail,CSE,6.0,Paper Presentation,,"Duplicate registration_id: REG0973; Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0213,kevin.shepherd@college.edu,IT,1.0,Workshop,2026-05-04,Duplicate registration_id: REG0213
+REG0151,kevin.hays@college.edu,MECH,3.0,Code Sprint,2026-05-20,Duplicate registration_id: REG0151
+REG0928,,CSE,5.0,Dance,2026-05-15,"Duplicate registration_id: REG0928; Email is null or empty; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Dance"
+REG0888,jackson@gmail.com,BIO,0.0,Tech Talk,invalid_date,"Duplicate registration_id: REG0888; Invalid department: BIO; Year 0 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0936,invalidmail,ECE,2.0,Paper Presentation,2026-05-15,Duplicate registration_id: REG0936; Invalid email format: invalidmail
+REG0122,cindy.rodriguez@gmail.com,MECH,3.0,Tech Talk,2026-05-16,Duplicate registration_id: REG0122
+REG0534,brittney.english@gmail.com,IT,2.0,Paper Presentation,2026-05-11,Duplicate registration_id: REG0534
+REG0631,missingatsymbol.com,EEE,5.0,Gaming,20/20/2026,"Duplicate registration_id: REG0631; Invalid email format: missingatsymbol.com; Year 5 not in allowed years [1, 2, 3, 4]; Unknown event name: Gaming; Unrecognised date format: 20/20/2026"
+REG0322,maria.mcclain@gmail.com,IT,4.0,Hackathon,2026-05-14,Duplicate registration_id: REG0322
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026,"Duplicate registration_id: REG0758; Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0743,,CIVIL,,Workshop,invalid_date,Duplicate registration_id: REG0743; Email is null or empty; Invalid department: CIVIL; Year is null; Unrecognised date format: invalid_date
+REG0609,invalidmail,CSE,2.0,Tech Talk,,Duplicate registration_id: REG0609; Invalid email format: invalidmail; Date is null or empty
+REG0310,thomas.brooks@gmail.com,ECE,2.0,Workshop,2026-05-18,Duplicate registration_id: REG0310
+REG0962,katrina@gmail.com,AI,-1.0,Code Sprint,invalid_date,"Duplicate registration_id: REG0962; Invalid department: AI; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: invalid_date"
+REG0042,alyssa.huerta@gmail.com,CSE,4.0,Hackathon,2026-05-16,Duplicate registration_id: REG0042
+REG0025,william.gregory@college.edu,MECH,4.0,Tech Talk,2026-05-14,Duplicate registration_id: REG0025
+REG0318,jennifer.barron@gmail.com,ECE,2.0,Code Sprint,2026-05-21,Duplicate registration_id: REG0318
+REG0659,missingatsymbol.com,CIVIL,0.0,Paper Presentation,,"Duplicate registration_id: REG0659; Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year 0 not in allowed years [1, 2, 3, 4]; Date is null or empty"
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026,"Duplicate registration_id: REG0758; Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+,student@random.org,BIO,6.0,Workshop,20/20/2026,"Registration ID is null or empty; Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0758,invalidmail,CSE,-1.0,Code Sprint,20/20/2026,"Duplicate registration_id: REG0758; Invalid email format: invalidmail; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0657,,BIO,2.0,Paper Presentation,2026-05-15,Duplicate registration_id: REG0657; Email is null or empty; Invalid department: BIO
+REG0459,ryan.edwards@yahoo.com,CSE,3.0,Hackathon,2026-05-12,Duplicate registration_id: REG0459
+,student@random.org,BIO,6.0,Workshop,20/20/2026,"Registration ID is null or empty; Invalid department: BIO; Year 6 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0729,student@random.org,BIO,4.0,Dance,2026-05-15,Duplicate registration_id: REG0729; Invalid department: BIO; Unknown event name: Dance
+REG0056,andrew.williams@college.edu,EEE,3.0,Tech Talk,2026-05-04,Duplicate registration_id: REG0056
+REG0427,stephanie.johnson@yahoo.com,MECH,4.0,Paper Presentation,2026-05-18,Duplicate registration_id: REG0427
+,missingatsymbol.com,CIVIL,-1.0,Paper Presentation,20/20/2026,"Registration ID is null or empty; Invalid email format: missingatsymbol.com; Invalid department: CIVIL; Year -1 not in allowed years [1, 2, 3, 4]; Unrecognised date format: 20/20/2026"
+REG0712,invalidmail,MECH,6.0,,20/20/2026,"Duplicate registration_id: REG0712; Invalid email format: invalidmail; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Unrecognised date format: 20/20/2026"
+REG0881,,CIVIL,2.0,Tech Talk,,Duplicate registration_id: REG0881; Email is null or empty; Invalid department: CIVIL; Date is null or empty
+,invalidmail,MECH,3.0,,,Registration ID is null or empty; Invalid email format: invalidmail; Event name is null or empty; Date is null or empty
+REG0909,invalidmail,MECH,,Tech Talk,invalid_date,Duplicate registration_id: REG0909; Invalid email format: invalidmail; Year is null; Unrecognised date format: invalid_date
+REG0995,,MECH,6.0,,,"Duplicate registration_id: REG0995; Email is null or empty; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0382,joshua.cruz@yahoo.com,CSE,3.0,Hackathon,2026-05-02,Duplicate registration_id: REG0382
+REG0252,christina.trevino@yahoo.com,IT,1.0,Workshop,2026-05-14,Duplicate registration_id: REG0252
+REG0791,jeffrey@gmail.com,ECE,6.0,,,"Duplicate registration_id: REG0791; Year 6 not in allowed years [1, 2, 3, 4]; Event name is null or empty; Date is null or empty"
+REG0431,suzanne.vargas@college.edu,ECE,1.0,Hackathon,2026-05-13,Duplicate registration_id: REG0431

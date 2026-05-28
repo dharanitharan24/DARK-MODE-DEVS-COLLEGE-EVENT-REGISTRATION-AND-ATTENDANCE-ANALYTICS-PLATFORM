@@ -1,0 +1,396 @@
+email_id,event_name,checkin_time,attendance_status,rejection_reason
+missingatsymbol.com,AI Meet,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unknown attendance status: 123
+unknown@gmail.com,,2026-05-20 10:00:00,Absent,Event name is null or empty
+missingatsymbol.com,Tech Talk,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+missingatsymbol.com,AI Meet,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime
+invalidmail,Hackathon,2026-05-20 10:00:00,123,Invalid email format: invalidmail; Unknown attendance status: 123
+unknown@gmail.com,Code Sprint,2026-05-20 10:00:00,123,Unknown attendance status: 123
+unknown@gmail.com,Tech Talk,invalid_datetime,Present,Unrecognised datetime format: invalid_datetime
+invalidmail,Workshop,invalid_datetime,Maybe,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+missingatsymbol.com,Gaming,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+student@random.org,Workshop,,Present,Check-in time is null or empty
+student@random.org,Tech Talk,2026-05-20 10:00:00,123,Unknown attendance status: 123
+missingatsymbol.com,AI Meet,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+unknown@gmail.com,Code Sprint,invalid_datetime,Present,Unrecognised datetime format: invalid_datetime
+,Code Sprint,2026-05-20 10:00:00,123,Email is null or empty; Unknown attendance status: 123
+unknown@gmail.com,AI Meet,20/05/2026 10:00,Present,Unknown event name: AI Meet
+invalidmail,Paper Presentation,2026-05-20 10:00:00,,Invalid email format: invalidmail; Attendance status is null or empty
+,,20/05/2026 10:00,,Email is null or empty; Event name is null or empty; Attendance status is null or empty
+student@random.org,Code Sprint,,Maybe,Check-in time is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Workshop,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+unknown@gmail.com,Paper Presentation,2026-05-20 10:00:00,123,Unknown attendance status: 123
+unknown@gmail.com,AI Meet,invalid_datetime,Maybe,Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+missingatsymbol.com,Code Sprint,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+invalidmail,Hackathon,2026-05-20 10:00:00,,Invalid email format: invalidmail; Attendance status is null or empty
+,AI Meet,2026-05-20 10:00:00,,Email is null or empty; Unknown event name: AI Meet; Attendance status is null or empty
+invalidmail,Code Sprint,invalid_datetime,Maybe,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+invalidmail,,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail; Event name is null or empty
+invalidmail,Dance,invalid_datetime,Absent,Invalid email format: invalidmail; Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+invalidmail,AI Meet,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail; Unknown event name: AI Meet
+unknown@gmail.com,Hackathon,,Present,Check-in time is null or empty
+,Code Sprint,invalid_datetime,,Email is null or empty; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+student@random.org,Code Sprint,20/05/2026 10:00,,Attendance status is null or empty
+missingatsymbol.com,Hackathon,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+,Gaming,20/05/2026 10:00,Maybe,Email is null or empty; Unknown event name: Gaming; Unknown attendance status: Maybe
+,Hackathon,invalid_datetime,Present,Email is null or empty; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Tech Talk,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+missingatsymbol.com,Code Sprint,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+missingatsymbol.com,Hackathon,invalid_datetime,Absent,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+invalidmail,AI Meet,,Maybe,Invalid email format: invalidmail; Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,Tech Talk,invalid_datetime,Present,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,AI Meet,2026-05-20 10:00:00,Maybe,Unknown event name: AI Meet; Unknown attendance status: Maybe
+invalidmail,Dance,,123,Invalid email format: invalidmail; Unknown event name: Dance; Check-in time is null or empty; Unknown attendance status: 123
+invalidmail,Gaming,invalid_datetime,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+unknown@gmail.com,Dance,20/05/2026 10:00,Present,Unknown event name: Dance
+,Hackathon,invalid_datetime,Absent,Email is null or empty; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,,2026-05-20 10:00:00,Maybe,Event name is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Code Sprint,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+invalidmail,Dance,,Absent,Invalid email format: invalidmail; Unknown event name: Dance; Check-in time is null or empty
+missingatsymbol.com,Tech Talk,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+,,20/05/2026 10:00,,Email is null or empty; Event name is null or empty; Attendance status is null or empty
+student@random.org,Gaming,2026-05-20 10:00:00,Present,Unknown event name: Gaming
+missingatsymbol.com,Paper Presentation,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+,,invalid_datetime,Absent,Email is null or empty; Event name is null or empty; Unrecognised datetime format: invalid_datetime
+invalidmail,Workshop,20/05/2026 10:00,,Invalid email format: invalidmail; Attendance status is null or empty
+invalidmail,Paper Presentation,2026-05-20 10:00:00,Maybe,Invalid email format: invalidmail; Unknown attendance status: Maybe
+unknown@gmail.com,,invalid_datetime,Maybe,Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+missingatsymbol.com,Dance,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+unknown@gmail.com,Workshop,invalid_datetime,Absent,Unrecognised datetime format: invalid_datetime
+invalidmail,,invalid_datetime,Present,Invalid email format: invalidmail; Event name is null or empty; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Dance,2026-05-20 10:00:00,,Unknown event name: Dance; Attendance status is null or empty
+missingatsymbol.com,,2026-05-20 10:00:00,Absent,Invalid email format: missingatsymbol.com; Event name is null or empty
+student@random.org,Tech Talk,,Present,Check-in time is null or empty
+,Hackathon,2026-05-20 10:00:00,Present,Email is null or empty
+,Tech Talk,,,Email is null or empty; Check-in time is null or empty; Attendance status is null or empty
+missingatsymbol.com,,,Absent,Invalid email format: missingatsymbol.com; Event name is null or empty; Check-in time is null or empty
+,Paper Presentation,invalid_datetime,Absent,Email is null or empty; Unrecognised datetime format: invalid_datetime
+student@random.org,Gaming,invalid_datetime,Present,Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+,Code Sprint,2026-05-20 10:00:00,,Email is null or empty; Attendance status is null or empty
+,Code Sprint,2026-05-20 10:00:00,Maybe,Email is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,2026-05-20 10:00:00,Absent,Invalid email format: missingatsymbol.com
+invalidmail,Gaming,,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,Workshop,20/05/2026 10:00,123,Invalid email format: invalidmail; Unknown attendance status: 123
+missingatsymbol.com,AI Meet,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet
+missingatsymbol.com,Dance,,123,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Check-in time is null or empty; Unknown attendance status: 123
+unknown@gmail.com,,invalid_datetime,123,Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,Paper Presentation,,Present,Invalid email format: invalidmail; Check-in time is null or empty
+,Gaming,,Present,Email is null or empty; Unknown event name: Gaming; Check-in time is null or empty
+missingatsymbol.com,Workshop,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+invalidmail,Paper Presentation,20/05/2026 10:00,Absent,Invalid email format: invalidmail
+invalidmail,Dance,20/05/2026 10:00,123,Invalid email format: invalidmail; Unknown event name: Dance; Unknown attendance status: 123
+unknown@gmail.com,Gaming,,Absent,Unknown event name: Gaming; Check-in time is null or empty
+unknown@gmail.com,Dance,invalid_datetime,,Unknown event name: Dance; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+,Dance,2026-05-20 10:00:00,Present,Email is null or empty; Unknown event name: Dance
+unknown@gmail.com,Hackathon,invalid_datetime,123,Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+missingatsymbol.com,Hackathon,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown attendance status: 123
+,Gaming,,Present,Email is null or empty; Unknown event name: Gaming; Check-in time is null or empty
+missingatsymbol.com,Code Sprint,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+missingatsymbol.com,Tech Talk,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+,AI Meet,invalid_datetime,Present,Email is null or empty; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Hackathon,,,Check-in time is null or empty; Attendance status is null or empty
+invalidmail,Code Sprint,2026-05-20 10:00:00,Present,Invalid email format: invalidmail
+invalidmail,,2026-05-20 10:00:00,123,Invalid email format: invalidmail; Event name is null or empty; Unknown attendance status: 123
+,,,Present,Email is null or empty; Event name is null or empty; Check-in time is null or empty
+invalidmail,Hackathon,2026-05-20 10:00:00,123,Invalid email format: invalidmail; Unknown attendance status: 123
+invalidmail,Workshop,,Absent,Invalid email format: invalidmail; Check-in time is null or empty
+missingatsymbol.com,Code Sprint,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+unknown@gmail.com,Tech Talk,,Present,Check-in time is null or empty
+invalidmail,AI Meet,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail; Unknown event name: AI Meet
+,Tech Talk,invalid_datetime,Absent,Email is null or empty; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Workshop,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+unknown@gmail.com,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+,Dance,,Present,Email is null or empty; Unknown event name: Dance; Check-in time is null or empty
+missingatsymbol.com,Hackathon,2026-05-20 10:00:00,Absent,Invalid email format: missingatsymbol.com
+missingatsymbol.com,AI Meet,invalid_datetime,,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+invalidmail,Gaming,20/05/2026 10:00,Present,Invalid email format: invalidmail; Unknown event name: Gaming
+missingatsymbol.com,Workshop,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+invalidmail,Code Sprint,2026-05-20 10:00:00,,Invalid email format: invalidmail; Attendance status is null or empty
+,Tech Talk,,123,Email is null or empty; Check-in time is null or empty; Unknown attendance status: 123
+missingatsymbol.com,Tech Talk,20/05/2026 10:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+,,,Absent,Email is null or empty; Event name is null or empty; Check-in time is null or empty
+,Code Sprint,invalid_datetime,,Email is null or empty; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+unknown@gmail.com,,,Absent,Event name is null or empty; Check-in time is null or empty
+,Code Sprint,invalid_datetime,Maybe,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,,20/05/2026 10:00,Present,Email is null or empty; Event name is null or empty
+invalidmail,,,Present,Invalid email format: invalidmail; Event name is null or empty; Check-in time is null or empty
+student@random.org,Code Sprint,invalid_datetime,,Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+invalidmail,Hackathon,invalid_datetime,Maybe,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+missingatsymbol.com,,,Present,Invalid email format: missingatsymbol.com; Event name is null or empty; Check-in time is null or empty
+unknown@gmail.com,,,Present,Event name is null or empty; Check-in time is null or empty
+invalidmail,Tech Talk,2026-05-20 10:00:00,Present,Invalid email format: invalidmail
+student@random.org,Paper Presentation,20/05/2026 10:00,123,Unknown attendance status: 123
+,Code Sprint,20/05/2026 10:00,123,Email is null or empty; Unknown attendance status: 123
+missingatsymbol.com,Code Sprint,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+unknown@gmail.com,Dance,20/05/2026 10:00,Maybe,Unknown event name: Dance; Unknown attendance status: Maybe
+student@random.org,Gaming,invalid_datetime,Present,Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Dance,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unknown attendance status: 123
+,Tech Talk,,Present,Email is null or empty; Check-in time is null or empty
+invalidmail,Workshop,,,Invalid email format: invalidmail; Check-in time is null or empty; Attendance status is null or empty
+invalidmail,Tech Talk,2026-05-20 10:00:00,Maybe,Invalid email format: invalidmail; Unknown attendance status: Maybe
+student@random.org,Hackathon,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,invalid_datetime,,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+student@random.org,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+invalidmail,Dance,invalid_datetime,Present,Invalid email format: invalidmail; Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+,AI Meet,invalid_datetime,,Email is null or empty; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+missingatsymbol.com,Paper Presentation,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+student@random.org,Code Sprint,,,Check-in time is null or empty; Attendance status is null or empty
+,Code Sprint,,Present,Email is null or empty; Check-in time is null or empty
+missingatsymbol.com,Paper Presentation,,Maybe,Invalid email format: missingatsymbol.com; Check-in time is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Dance,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Paper Presentation,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+missingatsymbol.com,Code Sprint,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+missingatsymbol.com,Dance,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Attendance status is null or empty
+,Workshop,,123,Email is null or empty; Check-in time is null or empty; Unknown attendance status: 123
+student@random.org,Hackathon,invalid_datetime,Absent,Unrecognised datetime format: invalid_datetime
+invalidmail,Hackathon,invalid_datetime,,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+student@random.org,Dance,20/05/2026 10:00,Present,Unknown event name: Dance
+missingatsymbol.com,Paper Presentation,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+student@random.org,Workshop,,Absent,Check-in time is null or empty
+unknown@gmail.com,Hackathon,invalid_datetime,Absent,Unrecognised datetime format: invalid_datetime
+invalidmail,Workshop,invalid_datetime,123,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,Paper Presentation,invalid_datetime,Absent,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+invalidmail,Hackathon,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail
+missingatsymbol.com,Workshop,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+missingatsymbol.com,Code Sprint,20/05/2026 10:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+,Tech Talk,invalid_datetime,Present,Email is null or empty; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Code Sprint,invalid_datetime,123,Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,Gaming,invalid_datetime,Present,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,,20/05/2026 10:00,Present,Event name is null or empty
+,Paper Presentation,,Present,Email is null or empty; Check-in time is null or empty
+invalidmail,Hackathon,2026-05-20 10:00:00,Present,Invalid email format: invalidmail
+invalidmail,Hackathon,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail
+student@random.org,Tech Talk,invalid_datetime,123,Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+missingatsymbol.com,Hackathon,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+invalidmail,Tech Talk,,123,Invalid email format: invalidmail; Check-in time is null or empty; Unknown attendance status: 123
+unknown@gmail.com,Code Sprint,invalid_datetime,Present,Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Gaming,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Attendance status is null or empty
+invalidmail,Gaming,invalid_datetime,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+invalidmail,Workshop,,Absent,Invalid email format: invalidmail; Check-in time is null or empty
+unknown@gmail.com,Gaming,20/05/2026 10:00,Present,Unknown event name: Gaming
+invalidmail,Workshop,2026-05-20 10:00:00,,Invalid email format: invalidmail; Attendance status is null or empty
+invalidmail,Gaming,invalid_datetime,123,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+,Code Sprint,,Present,Email is null or empty; Check-in time is null or empty
+missingatsymbol.com,AI Meet,20/05/2026 10:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unknown attendance status: Maybe
+missingatsymbol.com,Workshop,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+,AI Meet,20/05/2026 10:00,Absent,Email is null or empty; Unknown event name: AI Meet
+,Tech Talk,20/05/2026 10:00,Absent,Email is null or empty
+missingatsymbol.com,,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Event name is null or empty; Unrecognised datetime format: invalid_datetime
+invalidmail,,20/05/2026 10:00,Present,Invalid email format: invalidmail; Event name is null or empty
+unknown@gmail.com,Gaming,invalid_datetime,Maybe,Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,Paper Presentation,2026-05-20 10:00:00,Maybe,Email is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,invalid_datetime,Absent,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Workshop,,Absent,Check-in time is null or empty
+,Tech Talk,,Maybe,Email is null or empty; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,Workshop,invalid_datetime,Present,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+,Dance,20/05/2026 10:00,Present,Email is null or empty; Unknown event name: Dance
+unknown@gmail.com,Workshop,20/05/2026 10:00,123,Unknown attendance status: 123
+student@random.org,Code Sprint,invalid_datetime,Present,Unrecognised datetime format: invalid_datetime
+,,,,Email is null or empty; Event name is null or empty; Check-in time is null or empty; Attendance status is null or empty
+unknown@gmail.com,AI Meet,invalid_datetime,,Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+student@random.org,,20/05/2026 10:00,Absent,Event name is null or empty
+unknown@gmail.com,Dance,invalid_datetime,Absent,Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+,Workshop,invalid_datetime,,Email is null or empty; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+missingatsymbol.com,,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Event name is null or empty; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Hackathon,,Absent,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+,Dance,2026-05-20 10:00:00,Present,Email is null or empty; Unknown event name: Dance
+unknown@gmail.com,Code Sprint,2026-05-20 10:00:00,,Attendance status is null or empty
+invalidmail,AI Meet,20/05/2026 10:00,Maybe,Invalid email format: invalidmail; Unknown event name: AI Meet; Unknown attendance status: Maybe
+,Paper Presentation,invalid_datetime,Maybe,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,AI Meet,invalid_datetime,123,Email is null or empty; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+unknown@gmail.com,Dance,20/05/2026 10:00,,Unknown event name: Dance; Attendance status is null or empty
+student@random.org,AI Meet,2026-05-20 10:00:00,Present,Unknown event name: AI Meet
+invalidmail,Tech Talk,invalid_datetime,Absent,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+invalidmail,AI Meet,20/05/2026 10:00,Present,Invalid email format: invalidmail; Unknown event name: AI Meet
+missingatsymbol.com,Gaming,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,Hackathon,invalid_datetime,Present,Email is null or empty; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Code Sprint,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+,Gaming,,Maybe,Email is null or empty; Unknown event name: Gaming; Check-in time is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Dance,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Attendance status is null or empty
+,Workshop,2026-05-20 10:00:00,Present,Email is null or empty
+student@random.org,Paper Presentation,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+missingatsymbol.com,Code Sprint,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com
+missingatsymbol.com,Code Sprint,2026-05-20 10:00:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+,Gaming,invalid_datetime,,Email is null or empty; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+unknown@gmail.com,Code Sprint,invalid_datetime,123,Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+,Tech Talk,2026-05-20 10:00:00,Present,Email is null or empty
+unknown@gmail.com,Paper Presentation,,Absent,Check-in time is null or empty
+invalidmail,Dance,20/05/2026 10:00,123,Invalid email format: invalidmail; Unknown event name: Dance; Unknown attendance status: 123
+unknown@gmail.com,AI Meet,,123,Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: 123
+,Dance,2026-05-20 10:00:00,Present,Email is null or empty; Unknown event name: Dance
+unknown@gmail.com,Hackathon,invalid_datetime,Maybe,Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+student@random.org,Code Sprint,20/05/2026 10:00,Maybe,Unknown attendance status: Maybe
+invalidmail,Tech Talk,20/05/2026 10:00,Maybe,Invalid email format: invalidmail; Unknown attendance status: Maybe
+student@random.org,Code Sprint,20/05/2026 10:00,Maybe,Unknown attendance status: Maybe
+missingatsymbol.com,AI Meet,,,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Check-in time is null or empty; Attendance status is null or empty
+missingatsymbol.com,Tech Talk,2026-05-20 10:00:00,123,Invalid email format: missingatsymbol.com; Unknown attendance status: 123
+missingatsymbol.com,Gaming,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: Gaming
+invalidmail,,2026-05-20 10:00:00,,Invalid email format: invalidmail; Event name is null or empty; Attendance status is null or empty
+,Workshop,2026-05-20 10:00:00,Maybe,Email is null or empty; Unknown attendance status: Maybe
+,Workshop,20/05/2026 10:00,123,Email is null or empty; Unknown attendance status: 123
+,AI Meet,invalid_datetime,Maybe,Email is null or empty; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,,2026-05-20 10:00:00,Present,Email is null or empty; Event name is null or empty
+invalidmail,Paper Presentation,,Present,Invalid email format: invalidmail; Check-in time is null or empty
+invalidmail,Workshop,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail
+invalidmail,Paper Presentation,,Absent,Invalid email format: invalidmail; Check-in time is null or empty
+,Workshop,invalid_datetime,Absent,Email is null or empty; Unrecognised datetime format: invalid_datetime
+,Workshop,20/05/2026 10:00,Present,Email is null or empty
+,Tech Talk,invalid_datetime,Maybe,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+invalidmail,Gaming,2026-05-20 10:00:00,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Unknown attendance status: Maybe
+student@random.org,Tech Talk,invalid_datetime,,Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+unknown@gmail.com,Hackathon,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+,AI Meet,,,Email is null or empty; Unknown event name: AI Meet; Check-in time is null or empty; Attendance status is null or empty
+invalidmail,Code Sprint,invalid_datetime,Present,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+invalidmail,Code Sprint,,Present,Invalid email format: invalidmail; Check-in time is null or empty
+invalidmail,Tech Talk,invalid_datetime,,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+student@random.org,Hackathon,20/05/2026 10:00,,Attendance status is null or empty
+invalidmail,Tech Talk,20/05/2026 10:00,Maybe,Invalid email format: invalidmail; Unknown attendance status: Maybe
+invalidmail,Paper Presentation,20/05/2026 10:00,123,Invalid email format: invalidmail; Unknown attendance status: 123
+unknown@gmail.com,Paper Presentation,20/05/2026 10:00,,Attendance status is null or empty
+missingatsymbol.com,Gaming,invalid_datetime,Present,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+,Tech Talk,invalid_datetime,123,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,AI Meet,,,Invalid email format: invalidmail; Unknown event name: AI Meet; Check-in time is null or empty; Attendance status is null or empty
+unknown@gmail.com,,,123,Event name is null or empty; Check-in time is null or empty; Unknown attendance status: 123
+unknown@gmail.com,Paper Presentation,invalid_datetime,,Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+missingatsymbol.com,Code Sprint,invalid_datetime,123,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,Workshop,2026-05-20 10:00:00,Present,Invalid email format: invalidmail
+invalidmail,Gaming,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail; Unknown event name: Gaming
+missingatsymbol.com,Gaming,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: Gaming
+,Workshop,,123,Email is null or empty; Check-in time is null or empty; Unknown attendance status: 123
+invalidmail,Gaming,20/05/2026 10:00,,Invalid email format: invalidmail; Unknown event name: Gaming; Attendance status is null or empty
+,Gaming,20/05/2026 10:00,Present,Email is null or empty; Unknown event name: Gaming
+missingatsymbol.com,Code Sprint,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+unknown@gmail.com,Paper Presentation,,Present,Check-in time is null or empty
+missingatsymbol.com,,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Event name is null or empty
+missingatsymbol.com,Tech Talk,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+missingatsymbol.com,AI Meet,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unknown attendance status: Maybe
+,Gaming,invalid_datetime,Present,Email is null or empty; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+student@random.org,AI Meet,,123,Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: 123
+invalidmail,Hackathon,invalid_datetime,Present,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+,Gaming,,Present,Email is null or empty; Unknown event name: Gaming; Check-in time is null or empty
+unknown@gmail.com,Workshop,,123,Check-in time is null or empty; Unknown attendance status: 123
+unknown@gmail.com,AI Meet,20/05/2026 10:00,Absent,Unknown event name: AI Meet
+unknown@gmail.com,Code Sprint,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+unknown@gmail.com,,,Present,Event name is null or empty; Check-in time is null or empty
+invalidmail,AI Meet,2026-05-20 10:00:00,123,Invalid email format: invalidmail; Unknown event name: AI Meet; Unknown attendance status: 123
+,Workshop,,,Email is null or empty; Check-in time is null or empty; Attendance status is null or empty
+missingatsymbol.com,AI Meet,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+student@random.org,Hackathon,,123,Check-in time is null or empty; Unknown attendance status: 123
+student@random.org,Workshop,,Maybe,Check-in time is null or empty; Unknown attendance status: Maybe
+,Hackathon,,Present,Email is null or empty; Check-in time is null or empty
+unknown@gmail.com,Paper Presentation,,123,Check-in time is null or empty; Unknown attendance status: 123
+invalidmail,Tech Talk,,Maybe,Invalid email format: invalidmail; Check-in time is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,20/05/2026 10:00,,Invalid email format: missingatsymbol.com; Attendance status is null or empty
+invalidmail,Code Sprint,,,Invalid email format: invalidmail; Check-in time is null or empty; Attendance status is null or empty
+missingatsymbol.com,Gaming,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unknown attendance status: Maybe
+missingatsymbol.com,Tech Talk,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com
+missingatsymbol.com,Code Sprint,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+invalidmail,,invalid_datetime,123,Invalid email format: invalidmail; Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,AI Meet,invalid_datetime,Present,Invalid email format: invalidmail; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Workshop,2026-05-20 10:00:00,Maybe,Unknown attendance status: Maybe
+,Dance,20/05/2026 10:00,Present,Email is null or empty; Unknown event name: Dance
+,Dance,2026-05-20 10:00:00,,Email is null or empty; Unknown event name: Dance; Attendance status is null or empty
+,,20/05/2026 10:00,,Email is null or empty; Event name is null or empty; Attendance status is null or empty
+invalidmail,Workshop,,Maybe,Invalid email format: invalidmail; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,Hackathon,2026-05-20 10:00:00,Absent,Invalid email format: invalidmail
+,AI Meet,,Present,Email is null or empty; Unknown event name: AI Meet; Check-in time is null or empty
+,Hackathon,invalid_datetime,Present,Email is null or empty; Unrecognised datetime format: invalid_datetime
+invalidmail,Gaming,invalid_datetime,,Invalid email format: invalidmail; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+unknown@gmail.com,Gaming,2026-05-20 10:00:00,Present,Unknown event name: Gaming
+,Code Sprint,invalid_datetime,123,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+invalidmail,Workshop,2026-05-20 10:00:00,Maybe,Invalid email format: invalidmail; Unknown attendance status: Maybe
+,Code Sprint,invalid_datetime,Maybe,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+student@random.org,Code Sprint,,Present,Check-in time is null or empty
+student@random.org,AI Meet,invalid_datetime,123,Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+missingatsymbol.com,Tech Talk,invalid_datetime,,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+missingatsymbol.com,Tech Talk,invalid_datetime,,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+,Code Sprint,,Maybe,Email is null or empty; Check-in time is null or empty; Unknown attendance status: Maybe
+student@random.org,Dance,invalid_datetime,Present,Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Paper Presentation,20/05/2026 10:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+missingatsymbol.com,AI Meet,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet
+missingatsymbol.com,Dance,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: Dance
+missingatsymbol.com,Tech Talk,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown attendance status: 123
+unknown@gmail.com,AI Meet,20/05/2026 10:00,123,Unknown event name: AI Meet; Unknown attendance status: 123
+unknown@gmail.com,Workshop,,Absent,Check-in time is null or empty
+missingatsymbol.com,Dance,,Present,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Check-in time is null or empty
+invalidmail,Tech Talk,20/05/2026 10:00,123,Invalid email format: invalidmail; Unknown attendance status: 123
+,,2026-05-20 10:00:00,Present,Email is null or empty; Event name is null or empty
+missingatsymbol.com,Dance,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: Dance
+unknown@gmail.com,Workshop,2026-05-20 10:00:00,123,Unknown attendance status: 123
+student@random.org,Code Sprint,2026-05-20 10:00:00,,Attendance status is null or empty
+invalidmail,Hackathon,20/05/2026 10:00,,Invalid email format: invalidmail; Attendance status is null or empty
+missingatsymbol.com,Workshop,20/05/2026 10:00,Present,Invalid email format: missingatsymbol.com
+student@random.org,Dance,2026-05-20 10:00:00,Present,Unknown event name: Dance
+missingatsymbol.com,Dance,20/05/2026 10:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unknown attendance status: Maybe
+missingatsymbol.com,Dance,2026-05-20 10:00:00,Present,Invalid email format: missingatsymbol.com; Unknown event name: Dance
+missingatsymbol.com,Gaming,,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,,2026-05-20 10:00:00,Maybe,Invalid email format: invalidmail; Event name is null or empty; Unknown attendance status: Maybe
+missingatsymbol.com,AI Meet,invalid_datetime,123,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+missingatsymbol.com,Hackathon,,Maybe,Invalid email format: missingatsymbol.com; Check-in time is null or empty; Unknown attendance status: Maybe
+student@random.org,,invalid_datetime,Absent,Event name is null or empty; Unrecognised datetime format: invalid_datetime
+student@random.org,Hackathon,,Present,Check-in time is null or empty
+unknown@gmail.com,Workshop,invalid_datetime,Absent,Unrecognised datetime format: invalid_datetime
+,Paper Presentation,20/05/2026 10:00,,Email is null or empty; Attendance status is null or empty
+invalidmail,Gaming,,,Invalid email format: invalidmail; Unknown event name: Gaming; Check-in time is null or empty; Attendance status is null or empty
+missingatsymbol.com,Hackathon,invalid_datetime,Absent,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime
+unknown@gmail.com,Workshop,20/05/2026 10:00,Maybe,Unknown attendance status: Maybe
+invalidmail,Dance,invalid_datetime,Present,Invalid email format: invalidmail; Unknown event name: Dance; Unrecognised datetime format: invalid_datetime
+,AI Meet,,Maybe,Email is null or empty; Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: Maybe
+unknown@gmail.com,Code Sprint,invalid_datetime,Present,Unrecognised datetime format: invalid_datetime
+student@random.org,AI Meet,,Present,Unknown event name: AI Meet; Check-in time is null or empty
+invalidmail,Hackathon,,Absent,Invalid email format: invalidmail; Check-in time is null or empty
+unknown@gmail.com,Gaming,invalid_datetime,Absent,Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime
+student@random.org,AI Meet,,Absent,Unknown event name: AI Meet; Check-in time is null or empty
+student@random.org,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+unknown@gmail.com,Dance,20/05/2026 10:00,Present,Unknown event name: Dance
+missingatsymbol.com,Paper Presentation,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+,,2026-05-20 10:00:00,,Email is null or empty; Event name is null or empty; Attendance status is null or empty
+unknown@gmail.com,,,Present,Event name is null or empty; Check-in time is null or empty
+,AI Meet,20/05/2026 10:00,123,Email is null or empty; Unknown event name: AI Meet; Unknown attendance status: 123
+,Hackathon,invalid_datetime,Maybe,Email is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+student@random.org,,invalid_datetime,123,Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+,Gaming,invalid_datetime,,Email is null or empty; Unknown event name: Gaming; Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+missingatsymbol.com,Code Sprint,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+unknown@gmail.com,AI Meet,2026-05-20 10:00:00,Maybe,Unknown event name: AI Meet; Unknown attendance status: Maybe
+,,20/05/2026 10:00,Absent,Email is null or empty; Event name is null or empty
+missingatsymbol.com,Paper Presentation,20/05/2026 10:00,Absent,Invalid email format: missingatsymbol.com
+unknown@gmail.com,Hackathon,invalid_datetime,,Unrecognised datetime format: invalid_datetime; Attendance status is null or empty
+invalidmail,Tech Talk,,Present,Invalid email format: invalidmail; Check-in time is null or empty
+unknown@gmail.com,Dance,20/05/2026 10:00,123,Unknown event name: Dance; Unknown attendance status: 123
+student@random.org,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+student@random.org,,20/05/2026 10:00,Absent,Event name is null or empty
+,Code Sprint,20/05/2026 10:00,,Email is null or empty; Attendance status is null or empty
+student@random.org,Tech Talk,,,Check-in time is null or empty; Attendance status is null or empty
+unknown@gmail.com,AI Meet,,123,Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: 123
+unknown@gmail.com,,20/05/2026 10:00,Present,Event name is null or empty
+student@random.org,,,Present,Event name is null or empty; Check-in time is null or empty
+,Code Sprint,20/05/2026 10:00,123,Email is null or empty; Unknown attendance status: 123
+missingatsymbol.com,AI Meet,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: AI Meet; Unknown attendance status: Maybe
+invalidmail,Workshop,2026-05-20 10:00:00,Present,Invalid email format: invalidmail
+missingatsymbol.com,Hackathon,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown attendance status: 123
+missingatsymbol.com,Paper Presentation,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+unknown@gmail.com,Gaming,,Present,Unknown event name: Gaming; Check-in time is null or empty
+unknown@gmail.com,Dance,2026-05-20 10:00:00,Maybe,Unknown event name: Dance; Unknown attendance status: Maybe
+unknown@gmail.com,Workshop,,Present,Check-in time is null or empty
+,Tech Talk,2026-05-20 10:00:00,Absent,Email is null or empty
+,Code Sprint,20/05/2026 10:00,123,Email is null or empty; Unknown attendance status: 123
+invalidmail,Paper Presentation,invalid_datetime,Absent,Invalid email format: invalidmail; Unrecognised datetime format: invalid_datetime
+,AI Meet,2026-05-20 10:00:00,,Email is null or empty; Unknown event name: AI Meet; Attendance status is null or empty
+missingatsymbol.com,Code Sprint,20/05/2026 10:00,Maybe,Invalid email format: missingatsymbol.com; Unknown attendance status: Maybe
+unknown@gmail.com,,,Absent,Event name is null or empty; Check-in time is null or empty
+missingatsymbol.com,Dance,20/05/2026 10:00,123,Invalid email format: missingatsymbol.com; Unknown event name: Dance; Unknown attendance status: 123
+,Code Sprint,20/05/2026 10:00,123,Email is null or empty; Unknown attendance status: 123
+missingatsymbol.com,Paper Presentation,invalid_datetime,Maybe,Invalid email format: missingatsymbol.com; Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+invalidmail,Gaming,,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Check-in time is null or empty; Unknown attendance status: Maybe
+unknown@gmail.com,Hackathon,invalid_datetime,Maybe,Unrecognised datetime format: invalid_datetime; Unknown attendance status: Maybe
+missingatsymbol.com,Hackathon,,Maybe,Invalid email format: missingatsymbol.com; Check-in time is null or empty; Unknown attendance status: Maybe
+,Tech Talk,invalid_datetime,Absent,Email is null or empty; Unrecognised datetime format: invalid_datetime
+student@random.org,AI Meet,,123,Unknown event name: AI Meet; Check-in time is null or empty; Unknown attendance status: 123
+invalidmail,Gaming,,Maybe,Invalid email format: invalidmail; Unknown event name: Gaming; Check-in time is null or empty; Unknown attendance status: Maybe
+invalidmail,AI Meet,20/05/2026 10:00,Present,Invalid email format: invalidmail; Unknown event name: AI Meet
+unknown@gmail.com,Workshop,invalid_datetime,Absent,Unrecognised datetime format: invalid_datetime
+missingatsymbol.com,Gaming,2026-05-20 10:00:00,Maybe,Invalid email format: missingatsymbol.com; Unknown event name: Gaming; Unknown attendance status: Maybe
+missingatsymbol.com,Tech Talk,,Present,Invalid email format: missingatsymbol.com; Check-in time is null or empty
+unknown@gmail.com,,invalid_datetime,123,Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123
+unknown@gmail.com,,invalid_datetime,123,Event name is null or empty; Unrecognised datetime format: invalid_datetime; Unknown attendance status: 123

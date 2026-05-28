@@ -1,0 +1,20 @@
+registration_id,email_id,department,year,event_name,registration_date
+R001,alice.smith@gmail.com,CSE,2,Hackathon,2024-03-01
+R002,bob.jones@college.edu,IT,3,Workshop,2024-03-02
+R003,carol.white@yahoo.com,ECE,1,Paper Presentation,2024-03-03
+R004,david.brown@gmail.com,EEE,4,Hackathon,2024-03-01
+R005,eve.martin@college.edu,MECH,2,Tech Talk,2024-03-05
+R006,frank.lee@gmail.com,CSE,3,Code Sprint,2024-03-06
+R007,grace.hall@yahoo.com,IT,1,Workshop,2024-03-02
+R008,harry.clark@college.edu,ECE,4,Hackathon,2024-03-01
+R009,irene.lewis@gmail.com,CSE,2,Tech Talk,2024-03-05
+R010,james.walker@yahoo.com,EEE,3,Paper Presentation,2024-03-03
+R011,kate.young@gmail.com,MECH,1,Code Sprint,2024-03-06
+R012,liam.scott@college.edu,IT,4,Hackathon,2024-03-01
+R013,mia.king@gmail.com,CSE,2,Workshop,2024-03-02
+R014,noah.green@yahoo.com,ECE,3,Tech Talk,2024-03-05
+R015,olivia.baker@college.edu,EEE,1,Code Sprint,2024-03-06
+R001,alice.smith@gmail.com,CSE,2,Hackathon,2024-03-01
+,bob.jones@college.edu,IT,3,Workshop,2024-03-02
+R017,INVALID_EMAIL,CSE,5,UnknownEvent,2024-03-01
+R018,peter.parker@gmail.com,INVALID_DEPT,2,Hackathon,2024-03-01
